@@ -1,54 +1,53 @@
 <!DOCTYPE html>
 <html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="robots" content="noindex,nofollow"><title>QA Equipa A/B · PowerLogos Saúde</title>
+<meta name="robots" content="noindex,nofollow"><title>QA Equipa · PowerLogos Saúde</title>
 <style>
 body{margin:0;font:15px/1.5 Inter,system-ui,sans-serif;color:#183047;background:#F5F7FA}
 main{max-width:1500px;margin:0 auto;padding:32px 20px 64px}
 h1{font-size:26px;margin:0 0 6px} h3{font-size:16px;margin:0 0 12px}
 .links a{display:inline-block;margin:6px 10px 0 0;padding:8px 14px;border-radius:999px;background:#0C2236;color:#fff;text-decoration:none;font-weight:600}
-.desc{margin:16px 0 24px;padding:0;list-style:none} .desc li{margin:4px 0}
 .par{background:#fff;border:1px solid #E1E9EE;border-radius:12px;padding:18px;margin:0 0 22px}
 .lado{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
 .par.m .lado{grid-template-columns:repeat(2,minmax(0,390px));justify-content:start}
-figure{margin:0} img{display:block;width:100%;height:auto;border:1px solid #E1E9EE;border-radius:6px}
+figure{margin:0} img{display:block;width:100%;height:auto;border:1px solid #E1E9EE;border-radius:6px;margin-top:8px}
 figcaption{font-size:13px;color:#55697A;margin-top:6px}
-table{border-collapse:collapse;background:#fff;width:100%} td{border-bottom:1px solid #E1E9EE;padding:6px 10px;font-size:13px}
-td.ok{color:#1F7A4A;font-weight:700;width:70px} td.no{color:#B3261E;font-weight:700;width:70px}
+table{border-collapse:collapse;background:#fff;width:100%} td{border-bottom:1px solid #E1E9EE;padding:6px 10px;font-size:13px;vertical-align:top}
+td.ok{color:#1F7A4A;font-weight:700;width:70px} td.no{color:#B3261E;font-weight:700;width:70px} td.i{color:#55697A;font-size:12px;word-break:break-all}
 @media (max-width:800px){.lado{grid-template-columns:1fr}}
 </style></head><body><main>
-<h1>Secção “Pessoas reais, estratégia próxima” · versões A e B</h1>
-<p>Prévia interna. Alternar na prévia pelo botão flutuante “Equipa A | B” (canto inferior esquerdo) ou pela URL. Copy intacta.</p>
-<p class="links"><a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?equipa=a#sobre">Abrir versão A</a><a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?equipa=b#sobre">Abrir versão B</a><a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?limpo&amp;equipa=b#sobre">B sem marcações</a></p>
-<ul class="desc"><li>A · foto a esquerda (5 pessoas inteiras, braço do 5.º completo), texto a direita; fade só nos últimos 5% da borda direita</li><li>B · faixa larga em cima com 9 pessoas (sem a Margarida, metades unidas), texto embaixo em 2 colunas; mobile em 2 filas</li></ul>
-<section class="par d"><h3>Desktop 1440</h3><div class="lado"><figure><a href="qa/eq-a-1440.jpg" target="_blank" rel="noopener"><img src="qa/eq-a-1440.jpg" alt="Versão A Desktop 1440" loading="lazy"></a><figcaption><b>Versão A</b> · <a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?equipa=a#sobre" target="_blank" rel="noopener">abrir na prévia</a></figcaption></figure><figure><a href="qa/eq-b-1440.jpg" target="_blank" rel="noopener"><img src="qa/eq-b-1440.jpg" alt="Versão B Desktop 1440" loading="lazy"></a><figcaption><b>Versão B</b> · <a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?equipa=b#sobre" target="_blank" rel="noopener">abrir na prévia</a></figcaption></figure></div></section><section class="par m"><h3>Mobile 390</h3><div class="lado"><figure><a href="qa/eq-a-390.jpg" target="_blank" rel="noopener"><img src="qa/eq-a-390.jpg" alt="Versão A Mobile 390" loading="lazy"></a><figcaption><b>Versão A</b> · <a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?equipa=a#sobre" target="_blank" rel="noopener">abrir na prévia</a></figcaption></figure><figure><a href="qa/eq-b-390.jpg" target="_blank" rel="noopener"><img src="qa/eq-b-390.jpg" alt="Versão B Mobile 390" loading="lazy"></a><figcaption><b>Versão B</b> · <a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?equipa=b#sobre" target="_blank" rel="noopener">abrir na prévia</a></figcaption></figure></div></section><section class="par d"><h3>Versão B · emenda entre o 5.º e o 7.º (zoom 2x)</h3><div class="lado"><figure><img src="qa/eq-b-costura-1440.jpg" alt="Zoom da emenda da foto de equipa na versão B" loading="lazy"><figcaption>Onde estava a Margarida</figcaption></figure></div></section>
-<h3>Verificações automáticas (29/29 OK, prévia pública)</h3>
-<table><tr><td class="ok">OK</td><td>A 1440 sem overflow horizontal</td></tr>
-<tr><td class="ok">OK</td><td>A 1440 sem 4xx / erros de JS</td></tr>
-<tr><td class="ok">OK</td><td>A 1440 seletor marca a versao certa</td></tr>
-<tr><td class="ok">OK</td><td>A 1440 texto visivel (nada preso no reveal)</td></tr>
-<tr><td class="ok">OK</td><td>A 1440 so a foto A visivel, asset de 5 pessoas</td></tr>
-<tr><td class="ok">OK</td><td>A 1440 braco do 5o acaba antes do texto (folga &gt;= 16px)</td></tr>
-<tr><td class="ok">OK</td><td>A 1440 foto assente na base da seccao e cabe nela</td></tr>
-<tr><td class="ok">OK</td><td>1440 clique no seletor B troca layout e URL</td></tr>
-<tr><td class="ok">OK</td><td>1440 clique no seletor A volta</td></tr>
-<tr><td class="ok">OK</td><td>B 1440 sem overflow horizontal</td></tr>
-<tr><td class="ok">OK</td><td>B 1440 sem 4xx / erros de JS</td></tr>
-<tr><td class="ok">OK</td><td>B 1440 seletor marca a versao certa</td></tr>
-<tr><td class="ok">OK</td><td>B 1440 texto visivel (nada preso no reveal)</td></tr>
-<tr><td class="ok">OK</td><td>B 1440 so a foto B visivel</td></tr>
-<tr><td class="ok">OK</td><td>B 1440 faixa larga (min 1280, 100%-40) com 9 pessoas</td></tr>
-<tr><td class="ok">OK</td><td>B 1440 texto embaixo em 2 colunas alinhadas</td></tr>
-<tr><td class="ok">OK</td><td>A 390 sem overflow horizontal</td></tr>
-<tr><td class="ok">OK</td><td>A 390 sem 4xx / erros de JS</td></tr>
-<tr><td class="ok">OK</td><td>A 390 seletor marca a versao certa</td></tr>
-<tr><td class="ok">OK</td><td>A 390 texto visivel (nada preso no reveal)</td></tr>
-<tr><td class="ok">OK</td><td>A 390 so a foto A visivel, asset de 5 pessoas</td></tr>
-<tr><td class="ok">OK</td><td>A 390 faixa no topo, largura total, texto abaixo</td></tr>
-<tr><td class="ok">OK</td><td>B 390 sem overflow horizontal</td></tr>
-<tr><td class="ok">OK</td><td>B 390 sem 4xx / erros de JS</td></tr>
-<tr><td class="ok">OK</td><td>B 390 seletor marca a versao certa</td></tr>
-<tr><td class="ok">OK</td><td>B 390 texto visivel (nada preso no reveal)</td></tr>
-<tr><td class="ok">OK</td><td>B 390 so a foto B visivel</td></tr>
-<tr><td class="ok">OK</td><td>B 390 imagem mobile (2 filas) em cima, texto embaixo</td></tr>
-<tr><td class="ok">OK</td><td>?limpo&amp;equipa=b: seletor escondido e versao B ativa</td></tr></table>
+<h1>Secção “Pessoas reais, estratégia próxima” · versão B final</h1>
+<p>Prévia interna. Versão A e seletor removidos. Foto com transparência longa de baixo para cima (opaca até 58% da altura, curva suave até transparente na base; mobile 70%), ligada ao fundo da secção. Copy intacta.</p>
+<p class="links"><a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/#sobre">Abrir na prévia</a><a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?limpo#sobre">Sem marcações</a></p>
+<section class="par d"><h3>Desktop 1440</h3>
+<div class="lado"><figure><a href="qa/eqf-secao-1440.jpg" target="_blank" rel="noopener"><img src="qa/eqf-secao-1440.jpg" alt="Secção Equipa Desktop 1440" loading="lazy"></a><figcaption>Secção inteira</figcaption></figure>
+<figure><a href="qa/eqf-base-1440.jpg" target="_blank" rel="noopener"><img src="qa/eqf-base-1440.jpg" alt="Base da foto Desktop 1440" loading="lazy"></a><figcaption>Metade de baixo da foto + fundo (texto escondido só para medir)</figcaption>
+<a href="qa/eqf-base-realce-1440.jpg" target="_blank" rel="noopener"><img src="qa/eqf-base-realce-1440.jpg" alt="Diferença ao fundo realçada 8x Desktop 1440" loading="lazy"></a><figcaption>Diferença para a cor do fundo realçada 8x: branco = igual ao fundo. Sem linha na base.<br>Últimas 3 linhas vs fundo (média, p99, máx): [[0.83, 1, 1], [0.83, 1, 1], [0.0, 0, 0]] · degrau base/fundo: [0.0, 0, 0]</figcaption></figure></div></section>
+<section class="par m"><h3>Mobile 390</h3>
+<div class="lado"><figure><a href="qa/eqf-secao-390.jpg" target="_blank" rel="noopener"><img src="qa/eqf-secao-390.jpg" alt="Secção Equipa Mobile 390" loading="lazy"></a><figcaption>Secção inteira</figcaption></figure>
+<figure><a href="qa/eqf-base-390.jpg" target="_blank" rel="noopener"><img src="qa/eqf-base-390.jpg" alt="Base da foto Mobile 390" loading="lazy"></a><figcaption>Metade de baixo da foto + fundo (texto escondido só para medir)</figcaption>
+<a href="qa/eqf-base-realce-390.jpg" target="_blank" rel="noopener"><img src="qa/eqf-base-realce-390.jpg" alt="Diferença ao fundo realçada 8x Mobile 390" loading="lazy"></a><figcaption>Diferença para a cor do fundo realçada 8x: branco = igual ao fundo. Sem linha na base.<br>Últimas 3 linhas vs fundo (média, p99, máx): [[0.6, 1, 1], [0.6, 1, 1], [0.0, 0, 0]] · degrau base/fundo: [0.0, 0, 0]</figcaption></figure></div></section>
+<h3>Verificações automáticas (23/23 OK, servidor local)</h3>
+<table><tr><td class="ok">OK</td><td>1440 index responde 200</td><td class="i">200</td></tr>
+<tr><td class="ok">OK</td><td>1440 sem overflow horizontal</td><td class="i">0</td></tr>
+<tr><td class="ok">OK</td><td>1440 sem 4xx / erros de JS</td><td class="i">[]</td></tr>
+<tr><td class="ok">OK</td><td>1440 versao A e seletor removidos (1 figura, sem .eq-switch/.teamimg-b/eq-b, sem imagens 5p/640/972)</td><td class="i">{&quot;nFig&quot;: 1, &quot;resto&quot;: {&quot;sw&quot;: 0, &quot;b&quot;: 0, &quot;eqB&quot;: false, &quot;p5&quot;: 0}}</td></tr>
+<tr><td class="ok">OK</td><td>1440 texto visivel (nada preso no reveal)</td><td class="i">{&quot;op&quot;: &quot;1&quot;, &quot;presos&quot;: 0}</td></tr>
+<tr><td class="ok">OK</td><td>1440 mascara longa aplicada (58% -&gt; transparente)</td><td class="i">&quot;linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) 58%, rgba(0, 0, 0, 0.957) 63.25%, rgba(0, 0&quot;</td></tr>
+<tr><td class="ok">OK</td><td>1440 faixa 9 pessoas (min 1280, 100%-40)</td><td class="i">{&quot;src&quot;: &quot;equipa-powerlogos-9p-1840.webp&quot;, &quot;w&quot;: 1280}</td></tr>
+<tr><td class="ok">OK</td><td>1440 texto em 2 colunas, encostado a base da foto (sobreposicao &lt;= 20px, so na zona transparente)</td><td class="i">{&quot;figB&quot;: 451, &quot;cols&quot;: [{&quot;l&quot;: 180, &quot;r&quot;: 688, &quot;t&quot;: 436, &quot;b&quot;: 733, &quot;w&quot;: 508, &quot;h&quot;: 297}, {&quot;l&quot;: 752, &quot;r&quot;: 1260, &quot;t&quot;: 436, &quot;b&quot;: 658, &quot;w&quot;</td></tr>
+<tr><td class="ok">OK</td><td>390 index responde 200</td><td class="i">200</td></tr>
+<tr><td class="ok">OK</td><td>390 sem overflow horizontal</td><td class="i">0</td></tr>
+<tr><td class="ok">OK</td><td>390 sem 4xx / erros de JS</td><td class="i">[]</td></tr>
+<tr><td class="ok">OK</td><td>390 versao A e seletor removidos (1 figura, sem .eq-switch/.teamimg-b/eq-b, sem imagens 5p/640/972)</td><td class="i">{&quot;nFig&quot;: 1, &quot;resto&quot;: {&quot;sw&quot;: 0, &quot;b&quot;: 0, &quot;eqB&quot;: false, &quot;p5&quot;: 0}}</td></tr>
+<tr><td class="ok">OK</td><td>390 texto visivel (nada preso no reveal)</td><td class="i">{&quot;op&quot;: &quot;1&quot;, &quot;presos&quot;: 0}</td></tr>
+<tr><td class="ok">OK</td><td>390 mascara longa aplicada (70% -&gt; transparente)</td><td class="i">&quot;linear-gradient(rgb(0, 0, 0) 0px, rgb(0, 0, 0) 70%, rgba(0, 0, 0, 0.957) 73.75%, rgba(0, 0&quot;</td></tr>
+<tr><td class="ok">OK</td><td>390 imagem mobile (2 filas) largura total, texto embaixo</td><td class="i">{&quot;src&quot;: &quot;equipa-powerlogos-9p-mobile-1062.webp&quot;, &quot;fig&quot;: {&quot;l&quot;: 0, &quot;r&quot;: 390, &quot;t&quot;: 64, &quot;b&quot;: 413, &quot;w&quot;: 390, &quot;h&quot;: 349}, &quot;cols&quot;: [{&quot;l&quot;: 20, &quot;r&quot;: 3</td></tr>
+<tr><td class="ok">OK</td><td>1440 fundo abaixo da foto = cor da seccao</td><td class="i">{&quot;css&quot;: [245, 247, 250], &quot;amostra&quot;: [245, 247, 250]}</td></tr>
+<tr><td class="ok">OK</td><td>1440 ultimas 3 linhas da imagem = fundo (media &lt;= 1, p99 &lt;= 3)</td><td class="i">[[0.83, 1, 1], [0.83, 1, 1], [0.0, 0, 0]]</td></tr>
+<tr><td class="ok">OK</td><td>1440 sem degrau na base (media &lt;= 1, p99 &lt;= 3)</td><td class="i">[0.0, 0, 0]</td></tr>
+<tr><td class="ok">OK</td><td>1440 fade suave (desvio do fundo cai a cada faixa de 80% a 98%; 98% &lt;= 5 de 255, invisivel)</td><td class="i">{&quot;40&quot;: 132.6, &quot;50&quot;: 152.4, &quot;58&quot;: 156.5, &quot;65&quot;: 148.7, &quot;70&quot;: 134.0, &quot;75&quot;: 113.0, &quot;80&quot;: 77.9, &quot;85&quot;: 52.1, &quot;90&quot;: 24.1, &quot;95&quot;: 7.6, &quot;98&quot;: 3.1}</td></tr>
+<tr><td class="ok">OK</td><td>390 fundo abaixo da foto = cor da seccao</td><td class="i">{&quot;css&quot;: [245, 247, 250], &quot;amostra&quot;: [245, 247, 250]}</td></tr>
+<tr><td class="ok">OK</td><td>390 ultimas 3 linhas da imagem = fundo (media &lt;= 1, p99 &lt;= 3)</td><td class="i">[[0.6, 1, 1], [0.6, 1, 1], [0.0, 0, 0]]</td></tr>
+<tr><td class="ok">OK</td><td>390 sem degrau na base (media &lt;= 1, p99 &lt;= 3)</td><td class="i">[0.0, 0, 0]</td></tr>
+<tr><td class="ok">OK</td><td>390 fade suave (desvio do fundo cai a cada faixa de 80% a 98%; 98% &lt;= 5 de 255, invisivel)</td><td class="i">{&quot;40&quot;: 174.4, &quot;50&quot;: 28.6, &quot;58&quot;: 63.6, &quot;65&quot;: 70.4, &quot;70&quot;: 102.6, &quot;75&quot;: 101.5, &quot;80&quot;: 87.7, &quot;85&quot;: 63.6, &quot;90&quot;: 36.7, &quot;95&quot;: 10.0, &quot;98&quot;: 3.2}</td></tr></table>
 </main></body></html>
