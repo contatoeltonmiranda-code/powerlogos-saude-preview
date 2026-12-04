@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA · acabamento premium · LP Marketing para a Saúde</title><meta name="robots" content="noindex, nofollow">
+<style>
+body{margin:0;font-family:Inter,Arial,sans-serif;color:#183047;background:#F5F7FA;line-height:1.55}
+.wrap{width:min(1240px,100% - 32px);margin:0 auto;padding:40px 0 80px}
+h1{font-size:28px;margin:0 0 6px;color:#112B43} h2{font-size:19px;margin:36px 0 12px;color:#112B43} h3{font-size:15px;margin:0 0 10px;color:#112B43}
+a.btn{display:inline-block;margin:6px 8px 0 0;padding:10px 14px;border-radius:8px;background:#007C83;color:#fff;text-decoration:none;font-weight:650;font-size:14px}
+ul{padding-left:18px} li{margin:3px 0}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #E1E9EE;font-size:13px}
+td{padding:7px 10px;border-top:1px solid #E1E9EE} td:first-child{font-weight:700;color:#00656B;width:70px}
+.par{background:#fff;border:1px solid #E1E9EE;border-radius:10px;padding:14px;margin-top:18px}
+.lado{display:grid;grid-template-columns:1fr 1fr;gap:14px;align-items:start}
+.par.m .lado{grid-template-columns:repeat(2,minmax(0,300px))}
+figure{margin:0} figure img{width:100%;height:auto;display:block;border-radius:6px;border:1px solid #E1E9EE}
+figcaption{font-size:12.5px;margin-top:6px;color:#55697A;font-weight:600}
+.vazio{font-size:13px;color:#55697A}
+.full{display:grid;grid-template-columns:repeat(2,minmax(0,360px));gap:14px}
+@media (max-width:700px){.lado,.full{grid-template-columns:1fr}}
+</style></head><body><div class="wrap">
+<h1>QA · acabamento premium (04/12/2026)</h1>
+<p>Três ajustes pedidos pelo Elton. Copy, paleta e layout geral sem alterações.</p>
+<ul>
+<li><b>Equipa:</b> a foto deixou de ser card e passou a fundo da secção, à esquerda, a esmaecer para a direita. Mobile: faixa no topo com fade para baixo.</li>
+<li><b>Acabamento</b> (recursos das LPs Sandro e Victor): entrada suave dos blocos ao rolar (respeita "reduzir movimento"), chanfro com filete dourado na entrada das secções escuras, divisor com losango entre duas secções brancas, linha que liga os 4 passos do método, sublinhado no menu, seta do botão que acompanha o hover, filete superior nos cartões ao passar o rato, traço curto antes dos sobretítulos.</li>
+<li><b>Marcações "a confirmar":</b> sem borda pontilhada; etiqueta sólida com fundo suave e ícone, igual em toda a página.</li>
+</ul>
+<a class="btn" href="./">Abrir a página</a><a class="btn" href="./?limpo">Sem marcações</a><a class="btn" href="qa-imagens.html">QA das imagens</a><a class="btn" href="qa.html">QA geral</a>
+<h2>Verificações automáticas (1440 + 390, página inteira rolada)</h2><table><tr><td>OK</td><td>1440 reveal ativo antes de rolar (elementos a aguardar)</td></tr>
+<tr><td>OK</td><td>1440 sem overflow horizontal em toda a rolagem</td></tr>
+<tr><td>OK</td><td>1440 sem 4xx / erros de JS</td></tr>
+<tr><td>OK</td><td>1440 nenhum elemento preso invisivel apos rolar</td></tr>
+<tr><td>OK</td><td>1440 total de blocos com reveal</td></tr>
+<tr><td>OK</td><td>1440 nenhuma borda pontilhada/tracejada na pagina</td></tr>
+<tr><td>OK</td><td>1440 marcacoes &quot;a confirmar&quot; com estilo solido unico</td></tr>
+<tr><td>OK</td><td>1440 equipa: foto sem card (sem borda/sombra/raio)</td></tr>
+<tr><td>OK</td><td>1440 equipa: foto a esquerda, assente na base, texto a direita sem sobrepor pessoas</td></tr>
+<tr><td>OK</td><td>1440 chanfro de entrada nas seccoes navy</td></tr>
+<tr><td>OK</td><td>1440 hover no card: filete superior abre</td></tr>
+<tr><td>OK</td><td>390 reveal ativo antes de rolar (elementos a aguardar)</td></tr>
+<tr><td>OK</td><td>390 sem overflow horizontal em toda a rolagem</td></tr>
+<tr><td>OK</td><td>390 sem 4xx / erros de JS</td></tr>
+<tr><td>OK</td><td>390 nenhum elemento preso invisivel apos rolar</td></tr>
+<tr><td>OK</td><td>390 total de blocos com reveal</td></tr>
+<tr><td>OK</td><td>390 nenhuma borda pontilhada/tracejada na pagina</td></tr>
+<tr><td>OK</td><td>390 marcacoes &quot;a confirmar&quot; com estilo solido unico</td></tr>
+<tr><td>OK</td><td>390 equipa: foto sem card (sem borda/sombra/raio)</td></tr>
+<tr><td>OK</td><td>390 equipa: faixa no topo da seccao, largura total, texto abaixo</td></tr>
+<tr><td>OK</td><td>390 chanfro de entrada nas seccoes navy</td></tr>
+<tr><td>OK</td><td>prefers-reduced-motion: todos os blocos visiveis de imediato</td></tr></table>
+<h2>Antes x depois</h2>
+<section class="par d"><h3>Equipa 1440 · foto vira fundo à esquerda, sem card; texto à direita</h3><div class="lado"><figure><a href="qa/prem-antes-equipa-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-antes-equipa-1440.jpg" alt="antes: Equipa 1440 · foto vira fundo à esquerda, sem card; texto à direita" loading="lazy"></a><figcaption>Antes</figcaption></figure><figure><a href="qa/prem-depois-equipa-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-depois-equipa-1440.jpg" alt="depois: Equipa 1440 · foto vira fundo à esquerda, sem card; texto à direita" loading="lazy"></a><figcaption>Depois</figcaption></figure></div></section><section class="par m"><h3>Equipa 390 · faixa no topo com fade para baixo, texto abaixo</h3><div class="lado"><figure><a href="qa/prem-antes-equipa-390.jpg" target="_blank" rel="noopener"><img src="qa/prem-antes-equipa-390.jpg" alt="antes: Equipa 390 · faixa no topo com fade para baixo, texto abaixo" loading="lazy"></a><figcaption>Antes</figcaption></figure><figure><a href="qa/prem-depois-equipa-390.jpg" target="_blank" rel="noopener"><img src="qa/prem-depois-equipa-390.jpg" alt="depois: Equipa 390 · faixa no topo com fade para baixo, texto abaixo" loading="lazy"></a><figcaption>Depois</figcaption></figure></div></section><section class="par d"><h3>Resultados 1440 · etiqueta sólida e cartões sem tracejado</h3><div class="lado"><figure><a href="qa/prem-antes-resultados-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-antes-resultados-1440.jpg" alt="antes: Resultados 1440 · etiqueta sólida e cartões sem tracejado" loading="lazy"></a><figcaption>Antes</figcaption></figure><figure><a href="qa/prem-depois-resultados-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-depois-resultados-1440.jpg" alt="depois: Resultados 1440 · etiqueta sólida e cartões sem tracejado" loading="lazy"></a><figcaption>Depois</figcaption></figure></div></section><section class="par d"><h3>Entrada da secção Imprensa 1440 · chanfro com filete dourado</h3><div class="lado"><figure><a href="qa/prem-antes-costura-imprensa-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-antes-costura-imprensa-1440.jpg" alt="antes: Entrada da secção Imprensa 1440 · chanfro com filete dourado" loading="lazy"></a><figcaption>Antes</figcaption></figure><figure><a href="qa/prem-depois-costura-imprensa-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-depois-costura-imprensa-1440.jpg" alt="depois: Entrada da secção Imprensa 1440 · chanfro com filete dourado" loading="lazy"></a><figcaption>Depois</figcaption></figure></div></section><section class="par m"><h3>Imprensa 390 · provas de imprensa sem tracejado</h3><div class="lado"><figure><a href="qa/prem-antes-imprensa-390.jpg" target="_blank" rel="noopener"><img src="qa/prem-antes-imprensa-390.jpg" alt="antes: Imprensa 390 · provas de imprensa sem tracejado" loading="lazy"></a><figcaption>Antes</figcaption></figure><figure><a href="qa/prem-depois-imprensa-390.jpg" target="_blank" rel="noopener"><img src="qa/prem-depois-imprensa-390.jpg" alt="depois: Imprensa 390 · provas de imprensa sem tracejado" loading="lazy"></a><figcaption>Depois</figcaption></figure></div></section><section class="par d"><h3>Testemunho 1440 · divisor com losango + etiqueta do vídeo</h3><div class="lado"><figure><a href="qa/prem-antes-testemunho-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-antes-testemunho-1440.jpg" alt="antes: Testemunho 1440 · divisor com losango + etiqueta do vídeo" loading="lazy"></a><figcaption>Antes</figcaption></figure><figure><a href="qa/prem-depois-testemunho-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-depois-testemunho-1440.jpg" alt="depois: Testemunho 1440 · divisor com losango + etiqueta do vídeo" loading="lazy"></a><figcaption>Depois</figcaption></figure></div></section><section class="par d"><h3>Método 1440 · linha entre os passos (desenha-se ao entrar)</h3><div class="lado"><figure><a href="qa/prem-antes-metodo-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-antes-metodo-1440.jpg" alt="antes: Método 1440 · linha entre os passos (desenha-se ao entrar)" loading="lazy"></a><figcaption>Antes</figcaption></figure><figure><a href="qa/prem-depois-metodo-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-depois-metodo-1440.jpg" alt="depois: Método 1440 · linha entre os passos (desenha-se ao entrar)" loading="lazy"></a><figcaption>Depois</figcaption></figure></div></section><section class="par d"><h3>Secção final 1440 · chanfro + nota do formulário</h3><div class="lado"><figure><a href="qa/prem-antes-final-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-antes-final-1440.jpg" alt="antes: Secção final 1440 · chanfro + nota do formulário" loading="lazy"></a><figcaption>Antes</figcaption></figure><figure><a href="qa/prem-depois-final-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-depois-final-1440.jpg" alt="depois: Secção final 1440 · chanfro + nota do formulário" loading="lazy"></a><figcaption>Depois</figcaption></figure></div></section><section class="par m"><h3>Entrada da secção final 390</h3><div class="lado"><figure><a href="qa/prem-antes-costura-final-390.jpg" target="_blank" rel="noopener"><img src="qa/prem-antes-costura-final-390.jpg" alt="antes: Entrada da secção final 390" loading="lazy"></a><figcaption>Antes</figcaption></figure><figure><a href="qa/prem-depois-costura-final-390.jpg" target="_blank" rel="noopener"><img src="qa/prem-depois-costura-final-390.jpg" alt="depois: Entrada da secção final 390" loading="lazy"></a><figcaption>Depois</figcaption></figure></div></section><section class="par d"><h3>Hover num cartão (1440) · borda suaviza e filete superior abre</h3><div class="lado"><figure><img src="qa/prem-depois-hover-card-1440.jpg" alt="Hover num cartão de desafio" loading="lazy"><figcaption>Depois</figcaption></figure></div></section>
+<h2>Página inteira 1440</h2>
+<div class="full"><figure><a href="qa/prem-antes-full-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-antes-full-1440.jpg" alt="Página inteira antes" loading="lazy"></a><figcaption>Antes</figcaption></figure><figure><a href="qa/prem-depois-full-1440.jpg" target="_blank" rel="noopener"><img src="qa/prem-depois-full-1440.jpg" alt="Página inteira depois" loading="lazy"></a><figcaption>Depois</figcaption></figure></div>
+</div></body></html>
