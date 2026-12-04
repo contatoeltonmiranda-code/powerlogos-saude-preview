@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="pt-BR"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>QA interno · LP Marketing para a Saúde · PowerLogos</title><meta name="robots" content="noindex, nofollow">
+<style>
+@font-face{font-family:"Inter";src:url("assets/fonts/inter-latin-wght.woff2") format("woff2");font-weight:100 900;font-display:swap}
+body{margin:0;font-family:Inter,Arial,sans-serif;color:#183047;background:#F5F7FA;line-height:1.55}
+.wrap{width:min(1200px,100% - 32px);margin:0 auto;padding:40px 0 80px}
+h1{font-size:30px;letter-spacing:-.03em;margin:0 0 6px;color:#112B43} h2{font-size:20px;margin:40px 0 12px;color:#112B43}
+.links a{display:inline-block;margin:6px 8px 0 0;padding:10px 14px;border-radius:8px;background:#007C83;color:#fff;text-decoration:none;font-weight:650;font-size:14px}
+.links a.sec{background:#fff;color:#112B43;border:1px solid #D6E2E8}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #E1E9EE;font-size:13px}
+td{padding:7px 10px;border-top:1px solid #E1E9EE;vertical-align:top} td:first-child{font-weight:700;color:#00656B;white-space:nowrap}
+.grid{display:flex;flex-wrap:wrap;gap:18px;align-items:flex-start}
+figure{margin:0;background:#fff;border:1px solid #E1E9EE;border-radius:10px;padding:10px}
+figure.d{flex:1 1 560px;max-width:100%} figure.m{flex:0 0 280px}
+figure img{width:100%;height:auto;display:block;border-radius:6px;max-height:900px;object-fit:cover;object-position:top}
+figcaption{font-size:12.5px;color:#55697A;margin-top:8px}
+p.note{font-size:14px;color:#55697A;max-width:80ch}
+</style></head><body><div class="wrap">
+<h1>LP Marketing para a Saúde · PowerLogos</h1>
+<p class="note">Pré-visualização interna para aprovação do Elton. Não enviada ao cliente. Formulário não envia dados. QA headless (Chromium) no link público: https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/</p>
+<div class="links"><a href="index.html">Abrir a LP (com marcações)</a><a class="sec" href="index.html?limpo">LP sem marcações</a><a class="sec" href="obrigado.html">Página de obrigado</a></div>
+<h2>Resultado do QA: 46/46 verificações OK</h2>
+<table><tbody><tr><td>OK</td><td>[1440] sem overflow lateral</td><td>1440/1440</td></tr>
+<tr><td>OK</td><td>[1440] nenhum elemento além da largura</td><td></td></tr>
+<tr><td>OK</td><td>[1440] imagens carregadas</td><td>6 imgs</td></tr>
+<tr><td>OK</td><td>[1440] alt definido em todas as imagens</td><td></td></tr>
+<tr><td>OK</td><td>[1440] fonte Inter carregada</td><td></td></tr>
+<tr><td>OK</td><td>title &lt;= 60</td><td>53: Marketing Médico para Clínicas e Médicos | PowerLogos</td></tr>
+<tr><td>OK</td><td>description 140-160</td><td>150</td></tr>
+<tr><td>OK</td><td>apenas 1 H1</td><td>1</td></tr>
+<tr><td>OK</td><td>canonical</td><td>https://powerlogos.pt/marketing-saude/</td></tr>
+<tr><td>OK</td><td>JSON-LD válido</td><td></td></tr>
+<tr><td>OK</td><td>[1440] âncoras com destino</td><td></td></tr>
+<tr><td>OK</td><td>[1440] todos os CTAs levam ao formulário</td><td>7 CTAs</td></tr>
+<tr><td>OK</td><td>[1440] clique .nav-links a[href=&quot;#servicos&quot;] rola até #servicos</td><td>{&quot;pass&quot;:true,&quot;top&quot;:0,&quot;atEnd&quot;:false}</td></tr>
+<tr><td>OK</td><td>[1440] clique .nav-links a[href=&quot;#resultados&quot;] rola até #resultados</td><td>{&quot;pass&quot;:true,&quot;top&quot;:0,&quot;atEnd&quot;:false}</td></tr>
+<tr><td>OK</td><td>[1440] clique .nav-links a[href=&quot;#sobre&quot;] rola até #sobre</td><td>{&quot;pass&quot;:true,&quot;top&quot;:0,&quot;atEnd&quot;:false}</td></tr>
+<tr><td>OK</td><td>[1440] clique a.pill rola até #contacto</td><td>{&quot;pass&quot;:true,&quot;top&quot;:66,&quot;atEnd&quot;:true}</td></tr>
+<tr><td>OK</td><td>[1440] CTA hero rola até o formulário</td><td>{&quot;pass&quot;:true,&quot;top&quot;:66,&quot;atEnd&quot;:true}</td></tr>
+<tr><td>OK</td><td>[1440] alvos de toque &gt;= 44px</td><td></td></tr>
+<tr><td>OK</td><td>[1440] form vazio mostra 4 erros</td><td>4</td></tr>
+<tr><td>OK</td><td>[1440] e-mail e telefone inválidos barrados</td><td>Indique um e-mail válido (ex.: nome@clinica.pt). | Indique um telefone válido, com pelo menos 9 dígitos.</td></tr>
+<tr><td>OK</td><td>[1440] envio válido abre obrigado + 1 evento de conversão</td><td>eventos=1</td></tr>
+<tr><td>OK</td><td>[1440] atualizar obrigado não duplica conversão</td><td>eventos=0</td></tr>
+<tr><td>OK</td><td>[1440] form do hero envia</td><td>obrigado.html?origem=hero</td></tr>
+<tr><td>OK</td><td>[1440] honeypot bloqueia bot</td><td></td></tr>
+<tr><td>OK</td><td>[1440] sem erros de consola</td><td></td></tr>
+<tr><td>OK</td><td>[1440] sem respostas 4xx/5xx</td><td></td></tr>
+<tr><td>OK</td><td>[390] sem overflow lateral</td><td>390/390</td></tr>
+<tr><td>OK</td><td>[390] nenhum elemento além da largura</td><td></td></tr>
+<tr><td>OK</td><td>[390] imagens carregadas</td><td>6 imgs</td></tr>
+<tr><td>OK</td><td>[390] alt definido em todas as imagens</td><td></td></tr>
+<tr><td>OK</td><td>[390] fonte Inter carregada</td><td></td></tr>
+<tr><td>OK</td><td>[390] âncoras com destino</td><td></td></tr>
+<tr><td>OK</td><td>[390] todos os CTAs levam ao formulário</td><td>7 CTAs</td></tr>
+<tr><td>OK</td><td>[390] clique a.pill rola até #contacto</td><td>{&quot;pass&quot;:true,&quot;top&quot;:0,&quot;atEnd&quot;:false}</td></tr>
+<tr><td>OK</td><td>[390] CTA hero rola até o formulário</td><td>{&quot;pass&quot;:true,&quot;top&quot;:0,&quot;atEnd&quot;:false}</td></tr>
+<tr><td>OK</td><td>[390] alvos de toque &gt;= 44px</td><td></td></tr>
+<tr><td>OK</td><td>[390] CTA fixo aparece após o hero</td><td></td></tr>
+<tr><td>OK</td><td>[390] CTA fixo some no formulário</td><td></td></tr>
+<tr><td>OK</td><td>[390] form vazio mostra 4 erros</td><td>4</td></tr>
+<tr><td>OK</td><td>[390] e-mail e telefone inválidos barrados</td><td>Indique um e-mail válido (ex.: nome@clinica.pt). | Indique um telefone válido, com pelo menos 9 dígitos.</td></tr>
+<tr><td>OK</td><td>[390] envio válido abre obrigado + 1 evento de conversão</td><td>eventos=1</td></tr>
+<tr><td>OK</td><td>[390] atualizar obrigado não duplica conversão</td><td>eventos=0</td></tr>
+<tr><td>OK</td><td>[390] form do hero envia</td><td>obrigado.html?origem=hero</td></tr>
+<tr><td>OK</td><td>[390] honeypot bloqueia bot</td><td></td></tr>
+<tr><td>OK</td><td>[390] sem erros de consola</td><td></td></tr>
+<tr><td>OK</td><td>[390] sem respostas 4xx/5xx</td><td></td></tr></tbody></table>
+<h2>Prints</h2>
+<div class="grid"><figure class="d"><a href="qa/lp-1440-dobra.jpg" target="_blank" rel="noopener"><img src="qa/lp-1440-dobra.jpg" alt="Desktop 1440 · primeira dobra" loading="lazy"></a><figcaption>Desktop 1440 · primeira dobra</figcaption></figure>
+<figure class="m"><a href="qa/lp-390-dobra.jpg" target="_blank" rel="noopener"><img src="qa/lp-390-dobra.jpg" alt="Mobile 390 · primeira dobra" loading="lazy"></a><figcaption>Mobile 390 · primeira dobra</figcaption></figure>
+<figure class="d"><a href="qa/lp-1440-full.jpg" target="_blank" rel="noopener"><img src="qa/lp-1440-full.jpg" alt="Desktop 1440 · página completa (com marcações de pendência)" loading="lazy"></a><figcaption>Desktop 1440 · página completa (com marcações de pendência)</figcaption></figure>
+<figure class="d"><a href="qa/lp-1440-limpo-full.jpg" target="_blank" rel="noopener"><img src="qa/lp-1440-limpo-full.jpg" alt="Desktop 1440 · página completa sem marcações (?limpo)" loading="lazy"></a><figcaption>Desktop 1440 · página completa sem marcações (?limpo)</figcaption></figure>
+<figure class="m"><a href="qa/lp-390-full.jpg" target="_blank" rel="noopener"><img src="qa/lp-390-full.jpg" alt="Mobile 390 · página completa" loading="lazy"></a><figcaption>Mobile 390 · página completa</figcaption></figure>
+<figure class="m"><a href="qa/lp-390-cta-fixo.jpg" target="_blank" rel="noopener"><img src="qa/lp-390-cta-fixo.jpg" alt="Mobile 390 · CTA fixo discreto a meio da página" loading="lazy"></a><figcaption>Mobile 390 · CTA fixo discreto a meio da página</figcaption></figure>
+<figure class="d"><a href="qa/form-erros-1440.jpg" target="_blank" rel="noopener"><img src="qa/form-erros-1440.jpg" alt="Formulário · validação (e-mail e telefone inválidos)" loading="lazy"></a><figcaption>Formulário · validação (e-mail e telefone inválidos)</figcaption></figure>
+<figure class="m"><a href="qa/form-erros-390.jpg" target="_blank" rel="noopener"><img src="qa/form-erros-390.jpg" alt="Formulário mobile · validação" loading="lazy"></a><figcaption>Formulário mobile · validação</figcaption></figure>
+<figure class="d"><a href="qa/obrigado-1440.jpg" target="_blank" rel="noopener"><img src="qa/obrigado-1440.jpg" alt="Página de obrigado · desktop" loading="lazy"></a><figcaption>Página de obrigado · desktop</figcaption></figure>
+<figure class="m"><a href="qa/obrigado-390.jpg" target="_blank" rel="noopener"><img src="qa/obrigado-390.jpg" alt="Página de obrigado · mobile" loading="lazy"></a><figcaption>Página de obrigado · mobile</figcaption></figure></div>
+</div></body></html>
