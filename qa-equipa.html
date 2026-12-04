@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-PT"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow"><title>QA Equipa A/B · PowerLogos Saúde</title>
+<style>
+body{margin:0;font:15px/1.5 Inter,system-ui,sans-serif;color:#183047;background:#F5F7FA}
+main{max-width:1500px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:26px;margin:0 0 6px} h3{font-size:16px;margin:0 0 12px}
+.links a{display:inline-block;margin:6px 10px 0 0;padding:8px 14px;border-radius:999px;background:#0C2236;color:#fff;text-decoration:none;font-weight:600}
+.desc{margin:16px 0 24px;padding:0;list-style:none} .desc li{margin:4px 0}
+.par{background:#fff;border:1px solid #E1E9EE;border-radius:12px;padding:18px;margin:0 0 22px}
+.lado{display:grid;grid-template-columns:1fr 1fr;gap:18px;align-items:start}
+.par.m .lado{grid-template-columns:repeat(2,minmax(0,390px));justify-content:start}
+figure{margin:0} img{display:block;width:100%;height:auto;border:1px solid #E1E9EE;border-radius:6px}
+figcaption{font-size:13px;color:#55697A;margin-top:6px}
+table{border-collapse:collapse;background:#fff;width:100%} td{border-bottom:1px solid #E1E9EE;padding:6px 10px;font-size:13px}
+td.ok{color:#1F7A4A;font-weight:700;width:70px} td.no{color:#B3261E;font-weight:700;width:70px}
+@media (max-width:800px){.lado{grid-template-columns:1fr}}
+</style></head><body><main>
+<h1>Secção “Pessoas reais, estratégia próxima” · versões A e B</h1>
+<p>Prévia interna. Alternar na prévia pelo botão flutuante “Equipa A | B” (canto inferior esquerdo) ou pela URL. Copy intacta.</p>
+<p class="links"><a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?equipa=a#sobre">Abrir versão A</a><a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?equipa=b#sobre">Abrir versão B</a><a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?limpo&amp;equipa=b#sobre">B sem marcações</a></p>
+<ul class="desc"><li>A · foto a esquerda (5 pessoas inteiras, braço do 5.º completo), texto a direita; fade só nos últimos 5% da borda direita</li><li>B · faixa larga em cima com 9 pessoas (sem a Margarida, metades unidas), texto embaixo em 2 colunas; mobile em 2 filas</li></ul>
+<section class="par d"><h3>Desktop 1440</h3><div class="lado"><figure><a href="qa/eq-a-1440.jpg" target="_blank" rel="noopener"><img src="qa/eq-a-1440.jpg" alt="Versão A Desktop 1440" loading="lazy"></a><figcaption><b>Versão A</b> · <a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?equipa=a#sobre" target="_blank" rel="noopener">abrir na prévia</a></figcaption></figure><figure><a href="qa/eq-b-1440.jpg" target="_blank" rel="noopener"><img src="qa/eq-b-1440.jpg" alt="Versão B Desktop 1440" loading="lazy"></a><figcaption><b>Versão B</b> · <a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?equipa=b#sobre" target="_blank" rel="noopener">abrir na prévia</a></figcaption></figure></div></section><section class="par m"><h3>Mobile 390</h3><div class="lado"><figure><a href="qa/eq-a-390.jpg" target="_blank" rel="noopener"><img src="qa/eq-a-390.jpg" alt="Versão A Mobile 390" loading="lazy"></a><figcaption><b>Versão A</b> · <a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?equipa=a#sobre" target="_blank" rel="noopener">abrir na prévia</a></figcaption></figure><figure><a href="qa/eq-b-390.jpg" target="_blank" rel="noopener"><img src="qa/eq-b-390.jpg" alt="Versão B Mobile 390" loading="lazy"></a><figcaption><b>Versão B</b> · <a href="https://contatoeltonmiranda-code.github.io/powerlogos-saude-preview/?equipa=b#sobre" target="_blank" rel="noopener">abrir na prévia</a></figcaption></figure></div></section><section class="par d"><h3>Versão B · emenda entre o 5.º e o 7.º (zoom 2x)</h3><div class="lado"><figure><img src="qa/eq-b-costura-1440.jpg" alt="Zoom da emenda da foto de equipa na versão B" loading="lazy"><figcaption>Onde estava a Margarida</figcaption></figure></div></section>
+<h3>Verificações automáticas (29/29 OK, servidor local)</h3>
+<table><tr><td class="ok">OK</td><td>A 1440 sem overflow horizontal</td></tr>
+<tr><td class="ok">OK</td><td>A 1440 sem 4xx / erros de JS</td></tr>
+<tr><td class="ok">OK</td><td>A 1440 seletor marca a versao certa</td></tr>
+<tr><td class="ok">OK</td><td>A 1440 texto visivel (nada preso no reveal)</td></tr>
+<tr><td class="ok">OK</td><td>A 1440 so a foto A visivel, asset de 5 pessoas</td></tr>
+<tr><td class="ok">OK</td><td>A 1440 braco do 5o acaba antes do texto (folga &gt;= 16px)</td></tr>
+<tr><td class="ok">OK</td><td>A 1440 foto assente na base da seccao e cabe nela</td></tr>
+<tr><td class="ok">OK</td><td>1440 clique no seletor B troca layout e URL</td></tr>
+<tr><td class="ok">OK</td><td>1440 clique no seletor A volta</td></tr>
+<tr><td class="ok">OK</td><td>B 1440 sem overflow horizontal</td></tr>
+<tr><td class="ok">OK</td><td>B 1440 sem 4xx / erros de JS</td></tr>
+<tr><td class="ok">OK</td><td>B 1440 seletor marca a versao certa</td></tr>
+<tr><td class="ok">OK</td><td>B 1440 texto visivel (nada preso no reveal)</td></tr>
+<tr><td class="ok">OK</td><td>B 1440 so a foto B visivel</td></tr>
+<tr><td class="ok">OK</td><td>B 1440 faixa larga (min 1280, 100%-40) com 9 pessoas</td></tr>
+<tr><td class="ok">OK</td><td>B 1440 texto embaixo em 2 colunas alinhadas</td></tr>
+<tr><td class="ok">OK</td><td>A 390 sem overflow horizontal</td></tr>
+<tr><td class="ok">OK</td><td>A 390 sem 4xx / erros de JS</td></tr>
+<tr><td class="ok">OK</td><td>A 390 seletor marca a versao certa</td></tr>
+<tr><td class="ok">OK</td><td>A 390 texto visivel (nada preso no reveal)</td></tr>
+<tr><td class="ok">OK</td><td>A 390 so a foto A visivel, asset de 5 pessoas</td></tr>
+<tr><td class="ok">OK</td><td>A 390 faixa no topo, largura total, texto abaixo</td></tr>
+<tr><td class="ok">OK</td><td>B 390 sem overflow horizontal</td></tr>
+<tr><td class="ok">OK</td><td>B 390 sem 4xx / erros de JS</td></tr>
+<tr><td class="ok">OK</td><td>B 390 seletor marca a versao certa</td></tr>
+<tr><td class="ok">OK</td><td>B 390 texto visivel (nada preso no reveal)</td></tr>
+<tr><td class="ok">OK</td><td>B 390 so a foto B visivel</td></tr>
+<tr><td class="ok">OK</td><td>B 390 imagem mobile (2 filas) em cima, texto embaixo</td></tr>
+<tr><td class="ok">OK</td><td>?limpo&amp;equipa=b: seletor escondido e versao B ativa</td></tr></table>
+</main></body></html>

@@ -297,8 +297,27 @@ html.js .methodflow:not(.is-in)::after{transform:scaleX(0)}
 .teamgrid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,470px);gap:56px;align-items:center}
 .teamgrid > div{grid-column:2}
 /* fundo branco da foto some no fundo da seccao (multiply); pessoas assentam na base e esmaecem para a direita */
-.teamimg{position:absolute;left:0;bottom:0;margin:0;width:min(58vw,960px);aspect-ratio:972/607;z-index:-1;pointer-events:none;mix-blend-mode:multiply}
-.teamimg img{display:block;width:100%;height:100%;object-fit:contain;object-position:left bottom;-webkit-mask-image:linear-gradient(90deg,#000 0,#000 64%,rgba(0,0,0,.35) 80%,transparent 95%);mask-image:linear-gradient(90deg,#000 0,#000 64%,rgba(0,0,0,.35) 80%,transparent 95%)}
+/* A: 5 pessoas inteiras; largura calculada para o braco do 5o acabar antes da coluna de texto */
+.team{--tw:min(var(--wrap),100vw - 40px)}
+.teamimg{position:absolute;left:0;bottom:0;margin:0;width:min(1062px,calc(((100vw - var(--tw)) / 2 + var(--tw) - 526px) * 1.02));aspect-ratio:1062/510;z-index:-1;pointer-events:none;mix-blend-mode:multiply}
+.teamimg img{display:block;width:100%;height:100%;object-fit:contain;object-position:left bottom;-webkit-mask-image:linear-gradient(90deg,#000 0,#000 95%,transparent 100%);mask-image:linear-gradient(90deg,#000 0,#000 95%,transparent 100%)}
+.team-col > :first-child{margin-top:0}
+.team-col + .team-col h3{margin-top:26px}
+/* B: faixa larga com 9 pessoas em cima, texto em 2 colunas embaixo */
+.teamimg-b{display:none}
+.eq-b .teamimg{display:none}
+.eq-b .team{padding-top:clamp(32px,4vw,56px)}
+.eq-b .teamimg-b{display:block;width:min(1280px,100% - 40px);margin:0 auto clamp(28px,3vw,40px);mix-blend-mode:multiply}
+.eq-b .teamimg-b img{display:block;width:100%;height:auto;-webkit-mask-image:linear-gradient(180deg,#000 0,#000 80%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 80%,transparent 100%)}
+.eq-b .teamgrid{display:block}
+.eq-b .teamtext{display:grid;grid-template-columns:1fr 1fr;gap:0 64px;align-items:start}
+.eq-b .team-col + .team-col h3{margin-top:6px}
+/* Seletor A/B (so previa) */
+.eq-switch{position:fixed;left:16px;bottom:16px;z-index:60;display:flex;align-items:center;gap:4px;padding:5px;border-radius:999px;background:rgba(12,34,54,.92);box-shadow:0 8px 24px rgba(6,20,32,.3);font:600 13px/1 Inter,system-ui,sans-serif}
+.eq-switch span{color:#B9CAD5;padding:0 8px 0 10px;letter-spacing:.02em}
+.eq-switch a{display:grid;place-items:center;min-width:36px;height:36px;border-radius:999px;color:#fff;text-decoration:none}
+.eq-switch a[aria-current="true"]{background:var(--gold);color:#132a3f}
+.limpo .eq-switch{display:none}
 .team .h2{margin-bottom:16px}
 .team p{font-size:16px;color:var(--muted)}
 .team p + p{margin-top:12px}
@@ -344,7 +363,7 @@ html.js .methodflow:not(.is-in)::after{transform:scaleX(0)}
 /* Reveal no scroll (Sandro/Victor .rv): so com JS; varredura rAF garante que nada fica preso */
 html.js .rv{opacity:0;transform:translateY(18px);transition:opacity .9s var(--ease) var(--d,0ms),transform 1s var(--ease) var(--d,0ms)}
 html.js .rv.is-in{opacity:1;transform:none}
-html.js .teamimg.rv{transform:none;transition:opacity 1.2s var(--ease)}
+html.js .teamimg.rv,html.js .teamimg-b.rv{transform:none;transition:opacity 1.2s var(--ease)}
 .teamimg img{transition:transform 1.8s var(--ease)}
 html.js .teamimg.rv:not(.is-in) img{transform:scale(1.035);transform-origin:left bottom}
 
@@ -353,7 +372,6 @@ html.js .teamimg.rv:not(.is-in) img{transform:scale(1.035);transform-origin:left
 
 /* ===== Responsivo ===== */
 @media (max-width:1100px){
-  .teamimg{width:50vw}
   .trust-row{grid-template-columns:repeat(4,1fr)}
   .trust-row h2{grid-column:1/-1}
 }
@@ -367,7 +385,13 @@ html.js .teamimg.rv:not(.is-in) img{transform:scale(1.035);transform-origin:left
   .teamgrid{gap:8px}
   .teamgrid > div{grid-column:auto}
   .teamimg{position:relative;left:auto;bottom:auto;width:calc(100% + 40px);max-width:none;margin:0 -20px;z-index:0}
-  .teamimg img{-webkit-mask-image:linear-gradient(180deg,#000 0,#000 64%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 64%,transparent 100%)}
+  .teamimg img{-webkit-mask-image:linear-gradient(180deg,#000 0,#000 72%,transparent 100%);mask-image:linear-gradient(180deg,#000 0,#000 72%,transparent 100%)}
+  .teamimg{aspect-ratio:1062/510}
+  .eq-b .team{padding-top:24px}
+  .eq-b .teamtext{grid-template-columns:1fr;gap:0}
+  .eq-b .team-col + .team-col h3{margin-top:26px}
+  .eq-b .teamimg-b{width:100%;margin-bottom:24px}
+  .eq-switch{bottom:84px}
   .press,.final{--chf:26px}
   .methodflow::before,.methodflow::after{display:none}
   .final::before{background:linear-gradient(180deg,rgba(12,34,54,.66) 0%,rgba(12,34,54,.52) 45%,rgba(12,34,54,.60) 100%),url("assets/img/bg-conversa-final.webp") center 40%/cover no-repeat}
@@ -661,17 +685,29 @@ html.js .teamimg.rv:not(.is-in) img{transform:scale(1.035);transform-origin:left
 
 <!-- 09 EQUIPA -->
 <section class="section team" id="sobre" aria-labelledby="t-equipa">
+  <!-- Versao B (?equipa=b): faixa larga com 9 pessoas em cima, texto em 2 colunas embaixo -->
+  <figure class="teamimg-b">
+    <picture>
+      <source media="(max-width:640px)" srcset="assets/img/equipa-powerlogos-9p-mobile-720.webp 720w, assets/img/equipa-powerlogos-9p-mobile-1062.webp 1062w" sizes="100vw" width="1062" height="950">
+      <img src="assets/img/equipa-powerlogos-9p-1840.webp" srcset="assets/img/equipa-powerlogos-9p-1200.webp 1200w, assets/img/equipa-powerlogos-9p-1840.webp 1840w" sizes="(max-width:1320px) calc(100vw - 40px), 1280px" width="1840" height="510" loading="lazy" decoding="async" alt="Equipa da PowerLogos, agência de marketing para médicos e clínicas em Lisboa">
+    </picture>
+  </figure>
   <div class="wrap teamgrid">
+    <!-- Versao A (padrao, ?equipa=a): 5 pessoas inteiras como fundo a esquerda, texto a direita -->
     <figure class="teamimg">
-      <img src="assets/img/equipa-powerlogos-972.webp" srcset="assets/img/equipa-powerlogos-640.webp 640w, assets/img/equipa-powerlogos-972.webp 972w" sizes="(max-width:900px) 100vw, (max-width:1100px) 50vw, 58vw" width="972" height="607" loading="lazy" decoding="async" alt="Equipa da PowerLogos, agência de marketing para médicos e clínicas em Lisboa">
+      <img src="assets/img/equipa-powerlogos-5p-1062.webp" srcset="assets/img/equipa-powerlogos-5p-640.webp 640w, assets/img/equipa-powerlogos-5p-1062.webp 1062w" sizes="(max-width:900px) 100vw, 60vw" width="1062" height="510" loading="lazy" decoding="async" alt="Equipa da PowerLogos, agência de marketing para médicos e clínicas em Lisboa">
     </figure>
-    <div>
+    <div class="teamtext">
+      <div class="team-col">
       <h2 class="h2" id="t-equipa">Pessoas reais, estratégia próxima</h2>
       <p>A PowerLogos é uma agência portuguesa de marketing e comunicação com experiência em projetos de diferentes setores. Na área da saúde, reunimos competências de performance, posicionamento, produção audiovisual e assessoria de imprensa.</p>
       <p>Acompanhamos projetos em Lisboa e em todo o país, com uma abordagem que começa por ouvir, compreender e definir prioridades antes de executar.</p>
+      </div>
+      <div class="team-col">
       <h3>Conheça quem está por trás da estratégia</h3>
       <div class="founder">João Duarte Luzia <span class="dot" aria-hidden="true"></span> Fundador e CEO da PowerLogos <span class="pend"><svg class="icon" aria-hidden="true"><use href="#i-clock-pend"/></svg>Nome e cargo a confirmar</span></div>
       <p>Acreditamos que uma boa comunicação de saúde deve ser tão estratégica quanto responsável. O nosso compromisso é ajudar cada cliente a comunicar melhor o valor do seu trabalho, com proximidade e objetivos claros.</p>
+      </div>
     </div>
   </div>
 </section>
@@ -737,11 +773,31 @@ html.js .teamimg.rv:not(.is-in) img{transform:scale(1.035);transform-origin:left
   </div>
 </footer>
 
+<!-- Seletor A/B da secao Equipa: so pre-visualizacao, remover ao fechar a decisao -->
+<div class="eq-switch" role="group" aria-label="Pré-visualização: alternar layout da secção Equipa"><span>Equipa</span><a href="?equipa=a" data-eq="a">A</a><a href="?equipa=b" data-eq="b">B</a></div>
 <a class="cta sticky-cta" href="#contacto" data-cta="sticky" aria-hidden="true" tabindex="-1">Pedir Análise Estratégica <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
 
 <script>
 (function(){
   if(/[?&]limpo\b/.test(location.search)) document.documentElement.classList.add('limpo');
+  // Equipa A/B (so previa): ?equipa=b ativa a faixa larga; o seletor troca sem recarregar
+  (function(){
+    var root=document.documentElement, m=/[?&]equipa=(a|b)\b/i.exec(location.search), v=m?m[1].toLowerCase():'a';
+    function set(x){
+      v=x; root.classList.toggle('eq-b',x==='b');
+      document.querySelectorAll('.eq-switch a').forEach(function(a){ a.setAttribute('aria-current',a.getAttribute('data-eq')===x?'true':'false'); });
+    }
+    set(v);
+    document.addEventListener('click',function(e){
+      var a=e.target.closest && e.target.closest('.eq-switch a'); if(!a) return;
+      e.preventDefault(); var x=a.getAttribute('data-eq');
+      var q=location.search.replace(/([?&])equipa=(a|b)\b&?/i,'$1').replace(/[?&]$/,'');
+      q=(q?q+'&':'?')+'equipa='+x;
+      try{ history.replaceState(null,'',location.pathname+q+location.hash); }catch(_){}
+      set(x);
+      var t=document.getElementById('sobre'); if(t){ t.querySelectorAll('.rv').forEach(function(el){ el.classList.add('is-in'); }); }
+    });
+  })();
 
   var msgs={
     nome:'Indique o seu nome.',
@@ -779,7 +835,7 @@ html.js .teamimg.rv:not(.is-in) img{transform:scale(1.035);transform-origin:left
   });
 
   // Reveal no scroll: marca os blocos, escalona irmaos, IO + varredura rAF (scroll rapido nao deixa nada preso)
-  var RV=['.trust-row > *','.trust-text > p','.section .h2','.section .lead','.problems h3','.problem','.problem-close','.service','.services .cta-row','.extras','.video-card','.video-copy > :not(.h2):not(.lead)','.case','.presshead .side','.press h3.sub','.press-card','.press-proof','.press-note','.press .cta-row','.step','.method-close','.teamimg','.teamgrid > div > :not(.h2)','.question','.reassure','.finalform'];
+  var RV=['.trust-row > *','.trust-text > p','.section .h2','.section .lead','.problems h3','.problem','.problem-close','.service','.services .cta-row','.extras','.video-card','.video-copy > :not(.h2):not(.lead)','.case','.presshead .side','.press h3.sub','.press-card','.press-proof','.press-note','.press .cta-row','.step','.method-close','.teamimg','.teamimg-b','.team-col > :not(.h2)','.question','.reassure','.finalform'];
   var rvs=[];
   RV.forEach(function(sel){ document.querySelectorAll(sel).forEach(function(el){ if(!el.classList.contains('rv') && !el.closest('.top')){ el.classList.add('rv'); rvs.push(el); } }); });
   rvs.forEach(function(el){
