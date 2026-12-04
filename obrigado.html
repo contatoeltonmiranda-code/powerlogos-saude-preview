@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedido recebido | PowerLogos</title>
+<meta name="description" content="Confirmação do pedido de Análise Estratégica à PowerLogos. A equipa irá analisar o seu pedido e entrar em contacto através dos dados indicados.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://powerlogos.pt/marketing-saude/obrigado/">
+<link rel="preload" href="assets/fonts/inter-latin-wght.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Inter";src:url("assets/fonts/inter-latin-wght.woff2") format("woff2");font-weight:100 900;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;font-family:"Inter",Arial,sans-serif;color:#fff;background:radial-gradient(circle at 76% 30%,#1A5262 0,#112B43 46%,#0C2236 100%);-webkit-font-smoothing:antialiased;overflow-x:clip}
+::selection{background:#BFE6E4;color:#112B43}
+.wrap{width:min(1080px,100% - 40px);margin-inline:auto}
+header{height:88px;display:flex;align-items:center;border-bottom:1px solid rgba(255,255,255,.1)}
+header img{height:42px;width:auto}
+main{flex:1;display:flex;align-items:center;padding:64px 0}
+.box{max-width:640px}
+.ok{width:56px;height:56px;border-radius:50%;background:#0F6570;display:grid;place-items:center;margin-bottom:28px}
+.ok svg{width:26px;height:26px;stroke:#fff;fill:none;stroke-width:2.4;stroke-linecap:round;stroke-linejoin:round}
+h1{font-size:clamp(34px,5vw,52px);line-height:1.08;letter-spacing:-.035em;margin:0 0 20px;font-weight:800;text-wrap:balance}
+p{font-size:18px;line-height:1.6;color:#C9DAE3;margin:0 0 30px;max-width:56ch}
+.cta{display:inline-flex;align-items:center;gap:10px;min-height:52px;padding:16px 24px;border-radius:9px;background:#007C83;color:#fff;font-weight:700;text-decoration:none;transition:background-color .2s ease}
+.cta:hover{background:#00666C}
+.cta:focus-visible{outline:2px solid #8AD6D0;outline-offset:3px}
+.pend{display:inline-block;margin-top:28px;font-size:12px;font-weight:600;color:#F1DDB8;border:1px dashed #C5A16B;border-radius:7px;padding:6px 10px;background:rgba(197,161,107,.12)}
+footer{padding:24px 0;font-size:13px;color:#B8CAD4;border-top:1px solid rgba(255,255,255,.08)}
+footer a{color:#B8CAD4}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="index.html"><img src="assets/img/logo-powerlogos-branco.png" width="560" height="256" alt="PowerLogos"></a></div></header>
+<main>
+  <div class="wrap">
+    <div class="box">
+      <div class="ok" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h1>Pedido recebido. Obrigado pelo seu contacto!</h1>
+      <p>A equipa PowerLogos irá analisar o seu pedido e entrar em contacto através dos dados indicados. Entretanto, pode conhecer melhor o nosso trabalho no website da PowerLogos.</p>
+      <a class="cta" href="https://powerlogos.pt/">Conhecer a PowerLogos</a>
+      <div><span class="pend" id="pv">Pré-visualização: nenhum dado foi enviado. O evento de conversão dispara aqui, uma única vez por envio.</span></div>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap">PowerLogos · <a href="mailto:geral@powerlogos.pt">geral@powerlogos.pt</a> · <a href="https://powerlogos.pt/politica-de-privacidade/" target="_blank" rel="noopener">Política de Privacidade</a></div></footer>
+<script>
+(function(){
+  // Conversão só após envio bem-sucedido; sessionStorage evita contagem dupla ao atualizar a página.
+  var origem=(new URLSearchParams(location.search)).get('origem')||'';
+  var pend=null; try{ pend=sessionStorage.getItem('pl_lead_pending'); sessionStorage.removeItem('pl_lead_pending'); }catch(_){}
+  if(pend){
+    window.dataLayer=window.dataLayer||[];
+    window.dataLayer.push({event:'generate_lead',form_location:origem});
+  }
+})();
+</script>
+</body>
+</html>
