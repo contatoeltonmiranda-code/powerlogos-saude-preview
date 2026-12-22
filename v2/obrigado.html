@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pedido recebido | PowerLogos</title>
+<meta name="description" content="Confirmação do pedido de Análise Estratégica à PowerLogos. A equipa irá analisar o seu pedido e entrar em contacto através dos dados indicados.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://powerlogos.pt/marketing-saude/obrigado/">
+<link rel="preload" href="assets/fonts/lora-400.woff2" as="font" type="font/woff2" crossorigin>
+<style>
+@font-face{font-family:"Lora";src:url("assets/fonts/lora-400.woff2") format("woff2");font-weight:400;font-display:swap}
+@font-face{font-family:"Inter";src:url("assets/fonts/inter-400-700.woff2") format("woff2");font-weight:400 700;font-display:swap}
+*{box-sizing:border-box}
+body{margin:0;min-height:100vh;display:flex;flex-direction:column;font-family:"Inter",Arial,sans-serif;color:#fff;background:linear-gradient(105deg,#0E2439 0,#113649 45%,#145163 100%);-webkit-font-smoothing:antialiased;overflow-x:clip}
+::selection{background:#97E3D6;color:#0E2439}
+.wrap{width:min(1256px,100% - 2*clamp(20px,6.42vw,92px));margin-inline:auto}
+header .wrap{height:104px;display:flex;align-items:center;border-bottom:1px solid rgba(211,226,234,.24)}
+header img{width:114px;height:auto;display:block}
+main{flex:1;display:flex;align-items:center;padding:64px 0}
+.box{max-width:680px}
+.ok{width:56px;height:56px;border-radius:50%;border:1px solid #C2A26D;color:#F0D49A;display:grid;place-items:center;margin-bottom:28px}
+.ok svg{width:26px;height:26px;stroke:currentColor;fill:none;stroke-width:2.2;stroke-linecap:round;stroke-linejoin:round}
+h1{font-family:"Lora",Georgia,serif;font-size:clamp(35px,4.4vw,54px);line-height:1.12;letter-spacing:-.035em;margin:0 0 20px;font-weight:400;text-wrap:balance}
+p{font-size:19px;line-height:1.55;color:#D3E2EA;margin:0 0 32px;max-width:56ch}
+.cta{display:inline-flex;align-items:center;justify-content:center;min-height:60px;padding:14px 32px;border-radius:999px;background:#97E3D6;color:#0B2B38;font-size:18.5px;font-weight:700;text-decoration:none;transition:background-color .25s ease}
+.cta:hover{background:#B2EEE3}
+a:focus-visible{outline:2px solid #97E3D6;outline-offset:4px;border-radius:6px}
+.pend{display:block;margin-top:28px;font-size:14px;line-height:1.5;color:#D3E2EA}
+footer .wrap{padding:24px 0;font-size:15px;line-height:2;color:#D3E2EA;border-top:2px solid #C2A26D}
+footer a{color:inherit}
+</style>
+</head>
+<body>
+<header><div class="wrap"><a href="index.html"><img src="assets/img/v3/logo-powerlogos-branco.webp" width="342" height="156" alt="PowerLogos"></a></div></header>
+<main>
+  <div class="wrap">
+    <div class="box">
+      <div class="ok" aria-hidden="true"><svg viewBox="0 0 24 24"><path d="M5 12.5l4.5 4.5L19 7.5"/></svg></div>
+      <h1>Pedido recebido. Obrigado pelo seu contacto!</h1>
+      <p>A equipa PowerLogos irá analisar o seu pedido e entrar em contacto através dos dados indicados. Entretanto, pode conhecer melhor o nosso trabalho no website da PowerLogos.</p>
+      <a class="cta" href="https://powerlogos.pt/" target="_blank" rel="noopener">Conhecer a PowerLogos</a>
+      <div><span class="pend" id="pv">Pré-visualização: nenhum dado foi enviado. O evento de conversão dispara aqui, uma única vez por envio.</span></div>
+    </div>
+  </div>
+</main>
+<footer><div class="wrap">PowerLogos · <a href="mailto:geral@powerlogos.pt">geral@powerlogos.pt</a> · <a href="https://powerlogos.pt/politica-de-privacidade/" target="_blank" rel="noopener">Política de Privacidade</a></div></footer>
+<script>
+(function(){
+  // Conversão só após envio bem-sucedido; sessionStorage evita contagem dupla ao atualizar a página.
+  var origem=(new URLSearchParams(location.search)).get('origem')||'';
+  var pend=null; try{ pend=sessionStorage.getItem('pl_lead_pending'); sessionStorage.removeItem('pl_lead_pending'); }catch(_){}
+  if(pend){
+    window.dataLayer=window.dataLayer||[];
+    window.dataLayer.push({event:'generate_lead',form_location:origem});
+  }
+})();
+</script>
+</body>
+</html>
