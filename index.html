@@ -44,20 +44,20 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "Trabalham com clínicas ou também com médicos individualmente?", "acceptedAnswer": {"@type": "Answer", "text": "Com ambos. Desenvolvemos estratégias para profissionais que querem reforçar a sua marca pessoal e para clínicas que procuram melhorar a comunicação, o posicionamento e a captação de pacientes."}},
-        {"@type": "Question", "name": "Que especialidades podem trabalhar com a PowerLogos?", "acceptedAnswer": {"@type": "Answer", "text": "Acompanhamos projetos de diferentes áreas da saúde, incluindo clínicas médicas, medicina dentária e medicina estética. A proposta depende dos objetivos, do público e das regras aplicáveis a cada especialidade."}},
-        {"@type": "Question", "name": "A PowerLogos faz apenas gestão de redes sociais?", "acceptedAnswer": {"@type": "Answer", "text": "Não. As redes sociais podem fazer parte da estratégia, mas o nosso trabalho inclui também marketing de performance, desenvolvimento de marca pessoal, conteúdos audiovisuais, landing pages e assessoria de imprensa."}},
-        {"@type": "Question", "name": "Já tenho alguém a gerir as redes sociais. Posso trabalhar convosco?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Podemos avaliar necessidades complementares — por exemplo, campanhas de Google Ads, posicionamento médico ou assessoria de imprensa — sem pressupor a substituição de todos os parceiros atuais."}},
-        {"@type": "Question", "name": "É possível contratar apenas marca pessoal ou assessoria de imprensa?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, quando o serviço isolado fizer sentido para os objetivos do projeto. A primeira conversa ajuda-nos a perceber qual o modelo de colaboração mais adequado."}},
-        {"@type": "Question", "name": "Garantem mais pacientes ou presença na televisão?", "acceptedAnswer": {"@type": "Answer", "text": "Não prometemos resultados garantidos. A captação depende de vários fatores e as publicações ou entrevistas editoriais são sempre decididas pelos órgãos de comunicação social. Trabalhamos com método, acompanhamento e objetivos definidos em conjunto."}},
-        {"@type": "Question", "name": "Trabalham apenas em Lisboa?", "acceptedAnswer": {"@type": "Answer", "text": "Não. A PowerLogos trabalha com projetos em Lisboa e noutras regiões de Portugal, adaptando a colaboração às necessidades de cada cliente."}},
-        {"@type": "Question", "name": "Quanto custa trabalhar com a PowerLogos?", "acceptedAnswer": {"@type": "Answer", "text": "O investimento depende dos objetivos, dos serviços necessários e da dimensão do projeto. Após uma primeira conversa, podemos apresentar uma proposta adequada à sua realidade."}},
-        {"@type": "Question", "name": "O que acontece depois de pedir a Análise Estratégica?", "acceptedAnswer": {"@type": "Answer", "text": "A nossa equipa entra em contacto para conhecer o projeto, identificar as prioridades e perceber se existe enquadramento para uma colaboração. Este primeiro contacto não implica qualquer compromisso de contratação."}}
+        {"@type": "Question", "name": "Trabalham apenas com clínicas grandes?", "acceptedAnswer": {"@type": "Answer", "text": "Não. Desenvolvemos propostas para médicos individuais e clínicas de diferentes dimensões, de acordo com os objetivos de cada projeto."}},
+        {"@type": "Question", "name": "Já tenho alguém a gerir as redes sociais.", "acceptedAnswer": {"@type": "Answer", "text": "Podemos trabalhar áreas complementares, como Google Ads, posicionamento profissional e assessoria de imprensa."}},
+        {"@type": "Question", "name": "Posso desenvolver apenas a minha marca pessoal?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Criamos estratégias de comunicação adequadas ao perfil, especialidade e objetivos do profissional."}},
+        {"@type": "Question", "name": "Garantem presença na TV e nos jornais?", "acceptedAnswer": {"@type": "Answer", "text": "Não. As oportunidades dependem do interesse editorial e da decisão independente dos órgãos de comunicação."}},
+        {"@type": "Question", "name": "Como acompanho os resultados?", "acceptedAnswer": {"@type": "Answer", "text": "Definimos indicadores relevantes para cada projeto e analisamos os resultados das ações executadas."}},
+        {"@type": "Question", "name": "A análise obriga-me a contratar?", "acceptedAnswer": {"@type": "Answer", "text": "Não. É uma primeira conversa para conhecer o projeto e avaliar se existe enquadramento para uma colaboração."}}
       ]
     }
   ]
 }
 </script>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400..600&display=swap">
 <script>document.documentElement.classList.add('js')</script>
 <style>
 @font-face{font-family:"Inter";src:url("assets/fonts/inter-latin-wght.woff2") format("woff2");font-weight:100 900;font-style:normal;font-display:swap}
@@ -420,6 +420,54 @@ html.js .teamimg.rv{transform:none;transition:opacity 1.2s var(--ease)}
   html.js .rv{opacity:1;transform:none}
   html.js .methodflow:not(.is-in)::after{transform:none}
 }
+
+/* ===== v2: tipografia serifada, detalhes dourados, media, fotografias ===== */
+h1,h2,.video-card .caption strong,.service h3,.finalform h3{font-family:"Fraunces",Georgia,"Times New Roman",serif;letter-spacing:-.015em}
+.h2{font-weight:550;letter-spacing:-.018em}
+.hero h1{font-weight:500;letter-spacing:-.022em}
+.eyebrow::before{content:"";width:28px;height:1px;background:var(--gold);flex-shrink:0}
+.cta{box-shadow:0 0 0 1px rgba(197,161,107,.75),0 6px 16px rgba(8,24,38,.16)}
+.cta:hover{box-shadow:0 0 0 1px var(--gold),0 10px 22px rgba(8,24,38,.2)}
+.top{border-bottom:2px solid var(--gold)}
+.visual{min-height:0}
+.visual .photo{position:relative;width:100%;max-height:500px;border-color:rgba(197,161,107,.65)}
+/* meios de comunicação */
+.media{background:var(--navy-deep);color:#fff;padding:30px 0 32px;border-bottom:1px solid rgba(197,161,107,.45);text-align:center}
+.media .eyebrow{justify-content:center;color:var(--gold);margin-bottom:8px}
+.media .eyebrow::after{content:"";width:28px;height:1px;background:var(--gold);flex-shrink:0}
+.media h2{color:#fff;font-size:clamp(23px,2.6vw,30px);font-weight:500;line-height:1.2}
+.media ul{display:grid;grid-template-columns:repeat(4,1fr);list-style:none;margin:22px 0 0;padding:0}
+.media li{display:flex;align-items:center;justify-content:center;gap:10px;padding:6px 8px;font-size:15px;font-weight:600;border-left:1px solid rgba(197,161,107,.35)}
+.media li:first-child{border-left:0}
+.media li .icon{color:var(--gold)}
+.media .pend{margin-top:18px}
+/* credenciais */
+.trust{padding:28px 0}
+.trust-row{grid-template-columns:repeat(4,1fr)}
+.proof.partner{border:1px solid var(--gold);border-radius:var(--radius);padding:14px 16px;background:#FFFCF6}
+/* fotografias dos serviços */
+.service{padding-top:0;border-color:#E6DAC4}
+.service::before{display:none}
+.service .shot{display:block;width:calc(100% + 48px);max-width:none;margin:0 -24px 22px;aspect-ratio:4/3;object-fit:cover;border-bottom:2px solid var(--gold)}
+.service.highlight{border-color:var(--gold)}
+.service .pend{align-self:flex-start;margin-bottom:12px}
+.problem h3{font-size:18px;margin:0;line-height:1.3}
+.problem .tag{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--gold-ink)}
+.press{border-bottom:2px solid var(--gold)}
+.press-card{border-color:rgba(197,161,107,.45)}
+.reassure + .reassure{margin-top:12px}
+@media (max-width:900px){
+  .visual .photo{aspect-ratio:4/3;max-height:none}
+}
+@media (max-width:640px){
+  .trust-row{grid-template-columns:1fr 1fr}
+  .proof.partner{padding:12px 10px}
+  .proof.partner strong{font-size:15.5px}
+  .media ul{grid-template-columns:1fr 1fr;row-gap:12px}
+  .media li:nth-child(3){border-left:0}
+  .brand img{height:30px}
+  .nav-links .pill{padding:10px 11px;font-size:13px}
+}
 </style>
 </head>
 <body>
@@ -457,124 +505,59 @@ html.js .teamimg.rv{transform:none;transition:opacity 1.2s var(--ease)}
         <a href="#servicos">Soluções</a>
         <a href="#resultados">Resultados</a>
         <a href="#sobre">Quem somos</a>
-        <a href="#contacto" class="pill" data-cta="nav"><span>Pedir Análise<span class="hide-sm">&nbsp;Estratégica</span></span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+        <a href="#contacto" class="pill" data-cta="nav"><span>Pedir Análise Estratégica</span> <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
       </div>
     </nav>
 
     <!-- 01 HERO -->
     <div class="hero">
       <div class="hero-copy">
-        <p class="eyebrow">Marketing para médicos e clínicas</p>
+        <p class="eyebrow">Marketing estratégico para a saúde</p>
         <h1>Mais pacientes.<br><em>Mais autoridade.</em><br>Uma marca médica mais forte.</h1>
-        <p class="description">Marketing estratégico para médicos, clínicas e profissionais de saúde que querem crescer, diferenciar-se e comunicar o seu valor com confiança.</p>
-        <p class="description">Na PowerLogos, combinamos captação de pacientes, desenvolvimento de marca pessoal médica e assessoria de imprensa para construir estratégias de comunicação e crescimento adaptadas a cada projeto.</p>
+        <p class="description">Ajudamos médicos e clínicas a crescer e a destacar-se com estratégias de captação de pacientes, marca pessoal e assessoria de imprensa.</p>
         <div class="cta-row">
           <a class="cta" href="#contacto" data-cta="hero">Pedir Análise Estratégica <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-          <span class="cta-note">Uma primeira conversa personalizada, sem compromisso.</span>
+          <span class="cta-note">Contacto personalizado · Sem compromisso · Em todo o país</span>
         </div>
       </div>
 
       <div class="visual">
         <img class="photo" src="assets/img/hero-consulta-medica-1200.webp" srcset="assets/img/hero-consulta-medica-640.webp 640w, assets/img/hero-consulta-medica-1200.webp 1200w" sizes="(max-width:900px) 92vw, 440px" width="1200" height="1200" alt="Médica sorridente em consulta com paciente numa clínica privada, imagem de marketing para médicos e clínicas da PowerLogos" fetchpriority="high">
-        <form class="hero-form lead-form" id="form-hero" novalidate data-origem="hero" aria-labelledby="form-hero-title">
-          <h2 class="card-title" id="form-hero-title">Peça a sua Análise Estratégica</h2>
-          <div class="fields">
-            <div class="field"><label for="h-nome">Nome</label><input id="h-nome" name="nome" autocomplete="name" required placeholder="O seu nome"><span class="err" aria-live="polite"></span></div>
-            <div class="field"><label for="h-email">E-mail</label><input id="h-email" name="email" type="email" inputmode="email" autocomplete="email" required placeholder="nome@clinica.pt"><span class="err" aria-live="polite"></span></div>
-            <div class="field"><label for="h-tel">Telefone</label><input id="h-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+351 9XX XXX XXX"><span class="err" aria-live="polite"></span></div>
-            <div class="field"><label for="h-emp">Nome da clínica ou empresa</label><input id="h-emp" name="empresa" autocomplete="organization" required placeholder="Nome do projeto"><span class="err" aria-live="polite"></span></div>
-          </div>
-          <div class="hp" aria-hidden="true"><label for="h-site">Não preencher</label><input id="h-site" name="website" tabindex="-1" autocomplete="off"></div>
-          <button type="submit" class="cta">Pedir Análise Estratégica <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></button>
-          <p class="form-legal">Os seus dados serão utilizados para responder ao pedido de contacto, de acordo com a <a href="https://powerlogos.pt/politica-de-privacidade/" target="_blank" rel="noopener">Política de Privacidade</a> da PowerLogos.</p>
-        </form>
       </div>
     </div>
   </div>
 </header>
 
 <main>
-<!-- 02 CONFIANÇA -->
+<!-- 02 MEIOS DE COMUNICAÇÃO -->
+<section class="media on-dark" aria-labelledby="t-media">
+  <div class="wrap">
+    <p class="eyebrow">Assessoria de imprensa médica</p>
+    <h2 id="t-media">O seu conhecimento nos meios de comunicação social</h2>
+    <ul>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-tv"/></svg>Televisão</li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-radio"/></svg>Rádio</li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-news"/></svg>Imprensa</li>
+      <li><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg>Meios digitais</li>
+    </ul>
+    <span class="pend dark"><svg class="icon" aria-hidden="true"><use href="#i-clock-pend"/></svg>Logótipos dos meios a inserir aqui · a enviar e autorizar pelo cliente</span>
+  </div>
+</section>
+
+<!-- 03 CONFIANÇA -->
 <section class="trust" aria-labelledby="t-confianca">
   <div class="wrap">
     <div class="trust-row">
-      <h2 id="t-confianca">A confiança começa na experiência</h2>
+      <h2 class="sr-only" id="t-confianca">A confiança começa na experiência</h2>
       <div class="proof"><strong>8+ anos</strong><span>de experiência da agência</span></div>
       <div class="proof"><strong>+500</strong><span>empresas acompanhadas</span></div>
-      <div class="proof"><strong><img src="assets/img/mark-google.png" width="93" height="96" alt="">Google Partner</strong><span>Google Ads</span></div>
-      <div class="proof"><strong><img src="assets/img/mark-meta.png" width="120" height="80" alt="">Meta Partner</strong><span>Facebook e Instagram</span></div>
-    </div>
-    <div class="trust-text">
-      <p>Marketing para a saúde exige mais do que boas ideias. Exige estratégia, conhecimento do setor e capacidade de execução.</p>
-      <p>Trabalhamos com projetos de diferentes áreas e colocamos essa experiência ao serviço de médicos e clínicas que procuram uma presença digital consistente e uma abordagem profissional à comunicação. <strong>Uma proposta integrada: performance, marca pessoal, produção de conteúdos e relações com os media.</strong></p>
+      <div class="proof partner"><strong><img src="assets/img/mark-google.png" width="93" height="96" alt="">Google Partner</strong><span>Google Ads</span></div>
+      <div class="proof partner"><strong><img src="assets/img/mark-meta.png" width="120" height="80" alt="">Meta Partner</strong><span>Facebook e Instagram</span></div>
     </div>
   </div>
 </section>
 
-<!-- 03 PROBLEMA -->
-<section class="section problems" aria-labelledby="t-desafio">
-  <div class="wrap">
-    <h2 class="h2" id="t-desafio">O desafio não é apenas estar presente.<br> É ser a escolha certa.</h2>
-    <p class="lead">Tem uma boa equipa, investe na qualidade dos cuidados e sabe que o seu projeto tem potencial. Mas isso não significa que os pacientes certos o encontrem — nem que o mercado reconheça tudo o que diferencia a sua prática.</p>
-    <h3>Talvez se identifique com alguns destes desafios:</h3>
-    <div class="problem-grid">
-      <div class="problem"><span class="ic"><svg class="icon" aria-hidden="true"><use href="#i-calendar"/></svg></span><p>A clínica não recebe tantos pedidos de marcação como poderia.</p></div>
-      <div class="problem"><span class="ic"><svg class="icon" aria-hidden="true"><use href="#i-chart"/></svg></span><p>Existe investimento em marketing, mas é difícil perceber o impacto real.</p></div>
-      <div class="problem"><span class="ic"><svg class="icon" aria-hidden="true"><use href="#i-eye"/></svg></span><p>O seu conhecimento e percurso profissional ainda não têm a visibilidade que merecem.</p></div>
-      <div class="problem"><span class="ic"><svg class="icon" aria-hidden="true"><use href="#i-chat"/></svg></span><p>A presença nas redes sociais é irregular ou não acompanha a qualidade do trabalho clínico.</p></div>
-      <div class="problem"><span class="ic"><svg class="icon" aria-hidden="true"><use href="#i-clock"/></svg></span><p>Falta tempo para planear, produzir e manter uma comunicação consistente.</p></div>
-      <div class="problem"><span class="ic"><svg class="icon" aria-hidden="true"><use href="#i-compass"/></svg></span><p>Já trabalhou com fornecedores, mas não sentiu uma verdadeira orientação estratégica.</p></div>
-    </div>
-    <div class="problem-close">
-      <p>A solução não está necessariamente em publicar mais. Está em definir a mensagem certa, chegar às pessoas certas e construir confiança ao longo de toda a experiência de contacto.</p>
-      <a class="cta" href="#contacto" data-cta="problema">Quero analisar o meu projeto <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-    </div>
-  </div>
-</section>
-
-<!-- 04 PILARES -->
-<section class="section services" id="servicos" aria-labelledby="t-estrategia">
-  <div class="wrap">
-    <h2 class="h2" id="t-estrategia">Uma estratégia integrada para médicos e clínicas</h2>
-    <p class="lead">Não trabalhamos a comunicação como um conjunto de tarefas isoladas. Começamos pelos objetivos do seu projeto e combinamos os serviços que fazem sentido para os alcançar.</p>
-    <div class="three">
-      <article class="service">
-        <div class="head"><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-trend"/></svg></span><span class="num">01</span></div>
-        <h3>Captação de pacientes e marketing de performance</h3>
-        <p>Criamos estratégias de aquisição de procura qualificada através de Google Ads, Meta Ads e páginas de conversão. Da escolha dos canais à análise dos contactos, acompanhamos os indicadores que ajudam a perceber o impacto do investimento.</p>
-        <p class="inclui"><b>Inclui, conforme o projeto</b>Planeamento de campanhas, anúncios de pesquisa e redes sociais, landing pages, acompanhamento de leads e otimização contínua.</p>
-      </article>
-      <article class="service">
-        <div class="head"><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-user"/></svg></span><span class="num">02</span></div>
-        <h3>Marca pessoal e autoridade médica</h3>
-        <p>A experiência clínica merece uma comunicação à altura. Desenvolvemos o posicionamento de médicos e especialistas, transformando conhecimento e percurso profissional numa presença pública coerente, diferenciada e credível.</p>
-        <p class="inclui"><b>Inclui, conforme o projeto</b>Estratégia de marca pessoal, conteúdos especializados, fotografia, vídeo e comunicação para Instagram, LinkedIn, Facebook e TikTok.</p>
-      </article>
-      <article class="service highlight">
-        <div class="head"><span class="ico"><svg class="icon" aria-hidden="true"><use href="#i-mic"/></svg></span><span class="num">03</span></div>
-        <h3>Assessoria de imprensa e comunicação médica</h3>
-        <p>O conhecimento de um médico pode contribuir para esclarecer temas relevantes para a sociedade. Desenvolvemos estratégias de relações com os media, identificando temas e oportunidades editoriais para televisão, rádio, imprensa escrita e publicações digitais.</p>
-        <p class="inclui"><b>Inclui, conforme o projeto</b>Planeamento de temas, preparação de porta-vozes, propostas editoriais, acompanhamento de entrevistas e comunicação com jornalistas.</p>
-        <p class="disclaimer">A decisão de publicar ou entrevistar pertence sempre aos órgãos de comunicação social. Não prometemos cobertura editorial garantida.</p>
-      </article>
-    </div>
-    <div class="cta-row">
-      <a class="cta" href="#contacto" data-cta="pilares">Pedir Análise Estratégica <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
-    </div>
-    <div class="extras">
-      <h3>Outras competências que complementam a estratégia</h3>
-      <ul class="chips">
-        <li>Produção audiovisual e fotografia profissional</li>
-        <li>Gestão estratégica de redes sociais</li>
-        <li>Desenvolvimento de landing pages</li>
-        <li>Influencer marketing, quando adequado ao projeto</li>
-        <li>Novos formatos de publicidade digital, sujeitos à avaliação da sua relevância e disponibilidade</li>
-      </ul>
-    </div>
-  </div>
-</section>
-
-<!-- 05 TESTEMUNHO -->
+<!-- TESTEMUNHO (v2: em destaque, logo após as credenciais) -->
 <section class="section testimonial" id="resultados" aria-labelledby="t-experiencia">
   <div class="wrap video-grid">
     <div class="video-card ph-outline" role="img" aria-label="Espaço reservado para o vídeo do testemunho do Dr. David Sanz">
@@ -585,14 +568,56 @@ html.js .teamimg.rv{transform:none;transition:opacity 1.2s var(--ease)}
       <div class="caption"><strong>Dr. David Sanz</strong><small>Cirurgião maxilofacial · Cofundador do Instituto Português da Face</small></div>
     </div>
     <div class="video-copy">
-      <h2 class="h2" id="t-experiencia">A experiência de quem já trabalha connosco</h2>
-      <p class="lead">A melhor forma de conhecer a nossa abordagem é ouvir quem acompanha o trabalho da PowerLogos de perto.</p>
-      <h3>Testemunho do Dr. David Sanz</h3>
-      <p class="role">Cirurgião maxilofacial e cofundador do Instituto Português da Face.</p>
-      <p>Conheça a experiência do Dr. David Sanz com a PowerLogos e a importância de uma comunicação profissional alinhada com a identidade de um projeto médico.</p>
+      <p class="eyebrow">Confiança que se constrói</p>
+      <h2 class="h2" id="t-experiencia">De profissional para profissional.</h2>
+      <p class="lead">Conheça a experiência de um médico que trabalha com a PowerLogos e saiba como é desenvolvido o acompanhamento ao seu projeto.</p>
       <div class="cta-row">
-        <a class="cta" href="#contacto" data-cta="testemunho">Pedir a minha Análise Estratégica <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+        <a class="cta" href="#contacto" data-cta="testemunho">Pedir Análise Estratégica <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
       </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROBLEMA -->
+<section class="section problems" aria-labelledby="t-desafio">
+  <div class="wrap">
+    <h2 class="h2" id="t-desafio" style="margin-bottom:32px">A sua excelência clínica merece uma comunicação à altura.</h2>
+    <div class="problem-grid">
+      <div class="problem"><span class="tag">01 / Visibilidade</span><h3>Os pacientes não o encontram?</h3><p>Uma presença digital pouco clara pode limitar oportunidades de contacto e de marcação.</p></div>
+      <div class="problem"><span class="tag">02 / Diferenciação</span><h3>O seu trabalho não se destaca?</h3><p>A experiência e o conhecimento médico merecem uma comunicação consistente e credível.</p></div>
+      <div class="problem"><span class="tag">03 / Resultados</span><h3>O marketing não mostra retorno?</h3><p>Sem estratégia e medição, torna-se difícil perceber o impacto do investimento.</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- 04 PILARES -->
+<section class="section services" id="servicos" aria-labelledby="t-estrategia">
+  <div class="wrap">
+    <h2 class="h2" id="t-estrategia">Três pilares. Uma estratégia integrada.</h2>
+    <p class="lead">Muito mais do que gerir redes sociais: ajudamos a atrair procura, construir confiança e reforçar o reconhecimento.</p>
+    <div class="three">
+      <article class="service">
+        <img class="shot" src="assets/img/hero-rececao-clinica-640.webp" width="640" height="640" loading="lazy" decoding="async" alt="Receção de uma clínica privada">
+        <h3>Captação de pacientes</h3>
+        <p>Google Ads, Meta Ads e landing pages para gerar procura qualificada e novas oportunidades de marcação.</p>
+        <p class="inclui">Performance · Conversão · Dados</p>
+      </article>
+      <article class="service">
+        <img class="shot" src="assets/img/hero-medica-clinica-640.webp" width="640" height="640" loading="lazy" decoding="async" alt="Médica de bata branca no consultório">
+        <h3>Marca pessoal médica</h3>
+        <p>Posicionamento estratégico, vídeo, fotografia e conteúdo para comunicar a sua experiência.</p>
+        <p class="inclui">Autoridade · Reputação · Conteúdo</p>
+      </article>
+      <article class="service highlight">
+        <img class="shot" src="assets/img/bg-conversa-final.webp" width="2880" height="1607" loading="lazy" decoding="async" alt="Sala preparada para uma entrevista">
+        <span class="pend dark"><svg class="icon" aria-hidden="true"><use href="#i-clock-pend"/></svg>Fotografia de imprensa a enviar pelo cliente</span>
+        <h3>Assessoria de imprensa médica</h3>
+        <p>Estratégia editorial e relações com os media para criar oportunidades de visibilidade do seu conhecimento.</p>
+        <p class="inclui">TV · Rádio · Imprensa · Digital</p>
+      </article>
+    </div>
+    <div class="cta-row">
+      <a class="cta" href="#contacto" data-cta="pilares">Pedir Análise Estratégica <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
     </div>
   </div>
 </section>
@@ -601,19 +626,18 @@ html.js .teamimg.rv{transform:none;transition:opacity 1.2s var(--ease)}
 <section class="section results" aria-labelledby="t-resultados">
   <div class="wrap resultrow">
     <div>
-      <h2 class="h2" id="t-resultados">Resultados que merecem ser analisados</h2>
-      <p class="lead">Uma estratégia de marketing não deve ser avaliada apenas pelo número de publicações ou visualizações. Importa perceber que oportunidades gerou e como contribuiu para os objetivos do negócio.</p>
+      <h2 class="h2" id="t-resultados">Marketing com impacto mensurável.</h2>
+      <p class="lead">Importa perceber que oportunidades o marketing gerou para o negócio.</p>
     </div>
     <div class="case">
       <h3>Exemplo de projeto na área da medicina estética</h3>
-      <p>Trabalhámos a captação de contactos e o acompanhamento de resultados para um projeto da área da estética médica.</p>
       <span class="pend"><svg class="icon" aria-hidden="true"><use href="#i-clock-pend"/></svg>Métricas a validar pelo cliente: fonte, período e autorização de divulgação</span>
       <div class="stats">
         <div class="stat"><strong aria-hidden="true">—</strong><span>Leads / contactos</span></div>
         <div class="stat"><strong aria-hidden="true">—</strong><span>Marcações efetivas</span></div>
         <div class="stat"><strong aria-hidden="true">—</strong><span>Período da campanha</span></div>
       </div>
-      <p class="stat-note">Os resultados variam consoante a especialidade, localização, investimento, capacidade de resposta e contexto de cada clínica. Os exemplos apresentados não representam uma garantia de resultados futuros.</p>
+      <p class="stat-note">Os resultados variam de clínica para clínica e não garantem desempenhos futuros.</p>
     </div>
   </div>
 </section>
@@ -625,26 +649,26 @@ html.js .teamimg.rv{transform:none;transition:opacity 1.2s var(--ease)}
     <div class="presshead">
       <div>
         <p class="eyebrow">Assessoria de imprensa médica</p>
-        <h2 class="h2" id="t-imprensa">O seu conhecimento pode chegar mais longe</h2>
-        <p>Ser reconhecido pelo que sabe exige mais do que visibilidade. Exige uma comunicação relevante, rigorosa e preparada para diferentes públicos.</p>
+        <h2 class="h2" id="t-imprensa">O seu conhecimento merece chegar mais longe.</h2>
+        <p>Desenvolvemos assessoria de imprensa para médicos, criando oportunidades de participação editorial em meios de comunicação relevantes.</p>
       </div>
-      <div class="side"><p>A nossa assessoria de imprensa ajuda médicos e especialistas a identificar temas com interesse público e a apresentá-los aos meios de comunicação social, com enquadramento profissional e respeito pela independência editorial.</p></div>
+      <div class="side"><p>Da experiência clínica à informação de interesse público: ajudamos a transformar conhecimento especializado em comunicação clara e credível.</p></div>
     </div>
-    <h3 class="sub">Quatro formas de ampliar o alcance do conhecimento</h3>
-    <div class="presscards">
-      <div class="press-card"><div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-tv"/></svg></div><h4>Televisão</h4><p>Entrevistas e participações em programas com espaço para informação especializada.</p></div>
-      <div class="press-card"><div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-radio"/></svg></div><h4>Rádio</h4><p>Conversas e intervenções sobre temas de saúde com relevância pública.</p></div>
-      <div class="press-card"><div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-news"/></svg></div><h4>Imprensa escrita</h4><p>Artigos, entrevistas e contributos para publicações e revistas.</p></div>
-      <div class="press-card"><div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></div><h4>Meios digitais</h4><p>Conteúdos editoriais, entrevistas e participações em plataformas de informação online.</p></div>
+    <h3 class="sub sr-only">Meios de comunicação</h3>
+    <div class="presscards" style="margin-top:40px">
+      <div class="press-card"><div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-tv"/></svg></div><h4>Televisão</h4><p>Entrevistas e participações em programas informativos.</p></div>
+      <div class="press-card"><div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-radio"/></svg></div><h4>Rádio</h4><p>Conversas e esclarecimentos sobre temas de saúde.</p></div>
+      <div class="press-card"><div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-news"/></svg></div><h4>Imprensa</h4><p>Artigos, entrevistas e contributos especializados.</p></div>
+      <div class="press-card"><div class="ic"><svg class="icon" aria-hidden="true"><use href="#i-globe"/></svg></div><h4>Meios digitais</h4><p>Presença em publicações e plataformas de informação.</p></div>
     </div>
     <div class="press-proofs" aria-hidden="true">
       <div class="press-proof"><span class="pend dark"><svg class="icon"><use href="#i-clock-pend"/></svg>Prova de imprensa real 1</span><div><div class="ln"></div><div class="ln s" style="margin-top:8px"></div></div></div>
       <div class="press-proof"><span class="pend dark"><svg class="icon"><use href="#i-clock-pend"/></svg>Prova de imprensa real 2</span><div><div class="ln"></div><div class="ln s" style="margin-top:8px"></div></div></div>
       <div class="press-proof"><span class="pend dark"><svg class="icon"><use href="#i-clock-pend"/></svg>Prova de imprensa real 3</span><div><div class="ln"></div><div class="ln s" style="margin-top:8px"></div></div></div>
     </div>
-    <p class="press-note">Cada oportunidade depende do enquadramento do tema, do interesse jornalístico e da decisão do respetivo órgão de comunicação social.</p>
+    <p class="press-note">A presença editorial está sujeita a interesse jornalístico e à decisão de cada meio.</p>
     <div class="cta-row">
-      <a class="cta" href="#contacto" data-cta="imprensa">Quero reforçar a minha autoridade médica <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
+      <a class="cta" href="#contacto" data-cta="imprensa">Pedir Análise Estratégica <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></a>
     </div>
   </div>
 </section>
@@ -653,14 +677,12 @@ html.js .teamimg.rv{transform:none;transition:opacity 1.2s var(--ease)}
 <section class="section method" aria-labelledby="t-metodo">
   <div class="wrap">
     <h2 class="h2" id="t-metodo">Não começamos pelas publicações. Começamos pela estratégia.</h2>
-    <p class="lead">Cada especialidade, clínica e profissional tem uma realidade diferente. Por isso, desenvolvemos um plano adaptado às necessidades e à fase de crescimento de cada projeto.</p>
-    <ol class="methodflow">
-      <li class="step"><div class="round">01</div><svg class="icon arrow" aria-hidden="true"><use href="#i-arrow-r"/></svg><h3>Diagnóstico</h3><p>Conhecemos a clínica ou o especialista, os serviços prioritários, o posicionamento atual e os principais desafios de comunicação e captação.</p></li>
-      <li class="step"><div class="round">02</div><svg class="icon arrow" aria-hidden="true"><use href="#i-arrow-r"/></svg><h3>Posicionamento</h3><p>Definimos públicos, mensagens, canais e oportunidades, com atenção à credibilidade profissional e às exigências do setor da saúde.</p></li>
-      <li class="step"><div class="round">03</div><svg class="icon arrow" aria-hidden="true"><use href="#i-arrow-r"/></svg><h3>Execução</h3><p>Colocamos em prática as ações selecionadas: campanhas, produção de conteúdos, comunicação digital, marca pessoal e/ou assessoria de imprensa.</p></li>
-      <li class="step"><div class="round">04</div><h3>Acompanhamento</h3><p>Monitorizamos os indicadores definidos, analisamos o que está a funcionar e ajustamos o trabalho para melhorar continuamente a estratégia.</p></li>
+    <ol class="methodflow" style="margin-top:32px">
+      <li class="step"><div class="round">01</div><h3>Diagnóstico</h3><p>Conhecemos o projeto, os desafios e os objetivos.</p></li>
+      <li class="step"><div class="round">02</div><h3>Posicionamento</h3><p>Definimos público, mensagens e prioridades.</p></li>
+      <li class="step"><div class="round">03</div><h3>Execução</h3><p>Implementamos as ações e coordenamos os canais.</p></li>
+      <li class="step"><div class="round">04</div><h3>Otimização</h3><p>Medimos os indicadores e ajustamos a estratégia.</p></li>
     </ol>
-    <p class="method-close">Um método claro. Uma equipa próxima. Uma estratégia pensada para o seu projeto.</p>
   </div>
 </section>
 
@@ -676,14 +698,13 @@ html.js .teamimg.rv{transform:none;transition:opacity 1.2s var(--ease)}
   <div class="wrap teamgrid">
     <div class="teamtext">
       <div class="team-col">
-      <h2 class="h2" id="t-equipa">Pessoas reais, estratégia próxima</h2>
-      <p>A PowerLogos é uma agência portuguesa de marketing e comunicação com experiência em projetos de diferentes setores. Na área da saúde, reunimos competências de performance, posicionamento, produção audiovisual e assessoria de imprensa.</p>
-      <p>Acompanhamos projetos em Lisboa e em todo o país, com uma abordagem que começa por ouvir, compreender e definir prioridades antes de executar.</p>
+      <h2 class="h2" id="t-equipa">Uma equipa ao lado do seu projeto médico.</h2>
+      <p>Na PowerLogos, reunimos competências de performance, comunicação, vídeo e assessoria de imprensa para desenvolver estratégias adaptadas a médicos e clínicas.</p>
       </div>
       <div class="team-col">
       <h3>Conheça quem está por trás da estratégia</h3>
       <div class="founder">João Duarte Luzia <span class="dot" aria-hidden="true"></span> Fundador e CEO da PowerLogos <span class="pend"><svg class="icon" aria-hidden="true"><use href="#i-clock-pend"/></svg>Nome e cargo a confirmar</span></div>
-      <p>Acreditamos que uma boa comunicação de saúde deve ser tão estratégica quanto responsável. O nosso compromisso é ajudar cada cliente a comunicar melhor o valor do seu trabalho, com proximidade e objetivos claros.</p>
+      <p>Com acompanhamento próximo e foco em indicadores relevantes, trabalhamos com projetos em Lisboa e em todo o país.</p>
       </div>
     </div>
   </div>
@@ -692,17 +713,14 @@ html.js .teamimg.rv{transform:none;transition:opacity 1.2s var(--ease)}
 <!-- 10 FAQ -->
 <section class="section faq" id="perguntas" aria-labelledby="t-faq">
   <div class="wrap">
-    <h2 class="h2" id="t-faq">Perguntas frequentes</h2>
+    <h2 class="h2" id="t-faq">Perguntas que vale a pena esclarecer.</h2>
     <div class="faq-grid">
-      <div class="question"><h3>Trabalham com clínicas ou também com médicos individualmente?</h3><p>Com ambos. Desenvolvemos estratégias para profissionais que querem reforçar a sua marca pessoal e para clínicas que procuram melhorar a comunicação, o posicionamento e a captação de pacientes.</p></div>
-      <div class="question"><h3>Que especialidades podem trabalhar com a PowerLogos?</h3><p>Acompanhamos projetos de diferentes áreas da saúde, incluindo clínicas médicas, medicina dentária e medicina estética. A proposta depende dos objetivos, do público e das regras aplicáveis a cada especialidade.</p></div>
-      <div class="question"><h3>A PowerLogos faz apenas gestão de redes sociais?</h3><p>Não. As redes sociais podem fazer parte da estratégia, mas o nosso trabalho inclui também marketing de performance, desenvolvimento de marca pessoal, conteúdos audiovisuais, landing pages e assessoria de imprensa.</p></div>
-      <div class="question"><h3>Já tenho alguém a gerir as redes sociais. Posso trabalhar convosco?</h3><p>Sim. Podemos avaliar necessidades complementares — por exemplo, campanhas de Google Ads, posicionamento médico ou assessoria de imprensa — sem pressupor a substituição de todos os parceiros atuais.</p></div>
-      <div class="question"><h3>É possível contratar apenas marca pessoal ou assessoria de imprensa?</h3><p>Sim, quando o serviço isolado fizer sentido para os objetivos do projeto. A primeira conversa ajuda-nos a perceber qual o modelo de colaboração mais adequado.</p></div>
-      <div class="question"><h3>Garantem mais pacientes ou presença na televisão?</h3><p>Não prometemos resultados garantidos. A captação depende de vários fatores e as publicações ou entrevistas editoriais são sempre decididas pelos órgãos de comunicação social. Trabalhamos com método, acompanhamento e objetivos definidos em conjunto.</p></div>
-      <div class="question"><h3>Trabalham apenas em Lisboa?</h3><p>Não. A PowerLogos trabalha com projetos em Lisboa e noutras regiões de Portugal, adaptando a colaboração às necessidades de cada cliente.</p></div>
-      <div class="question"><h3>Quanto custa trabalhar com a PowerLogos?</h3><p>O investimento depende dos objetivos, dos serviços necessários e da dimensão do projeto. Após uma primeira conversa, podemos apresentar uma proposta adequada à sua realidade.</p></div>
-      <div class="question wide"><h3>O que acontece depois de pedir a Análise Estratégica?</h3><p>A nossa equipa entra em contacto para conhecer o projeto, identificar as prioridades e perceber se existe enquadramento para uma colaboração. Este primeiro contacto não implica qualquer compromisso de contratação.</p></div>
+      <div class="question"><h3>Trabalham apenas com clínicas grandes?</h3><p>Não. Desenvolvemos propostas para médicos individuais e clínicas de diferentes dimensões, de acordo com os objetivos de cada projeto.</p></div>
+      <div class="question"><h3>Já tenho alguém a gerir as redes sociais.</h3><p>Podemos trabalhar áreas complementares, como Google Ads, posicionamento profissional e assessoria de imprensa.</p></div>
+      <div class="question"><h3>Posso desenvolver apenas a minha marca pessoal?</h3><p>Sim. Criamos estratégias de comunicação adequadas ao perfil, especialidade e objetivos do profissional.</p></div>
+      <div class="question"><h3>Garantem presença na TV e nos jornais?</h3><p>Não. As oportunidades dependem do interesse editorial e da decisão independente dos órgãos de comunicação.</p></div>
+      <div class="question"><h3>Como acompanho os resultados?</h3><p>Definimos indicadores relevantes para cada projeto e analisamos os resultados das ações executadas.</p></div>
+      <div class="question"><h3>A análise obriga-me a contratar?</h3><p>Não. É uma primeira conversa para conhecer o projeto e avaliar se existe enquadramento para uma colaboração.</p></div>
     </div>
   </div>
 </section>
@@ -712,14 +730,15 @@ html.js .teamimg.rv{transform:none;transition:opacity 1.2s var(--ease)}
   <svg class="chanfro" viewBox="0 0 100 40" preserveAspectRatio="none" aria-hidden="true" focusable="false"><polyline points="0,40 20,40 24,0 76,0 80,40 100,40" fill="none" stroke="currentColor" stroke-width="2" vector-effect="non-scaling-stroke"/></svg>
   <div class="wrap finalgrid">
     <div>
-      <h2 class="h2" id="t-final">O próximo passo começa com uma conversa</h2>
-      <p class="lead">Se pretende atrair procura mais qualificada, fortalecer a sua marca médica ou criar novas oportunidades de reconhecimento profissional, teremos todo o gosto em conhecer o seu projeto.</p>
-      <p class="lead">Peça a sua Análise Estratégica e descubra onde a comunicação e o marketing podem fazer a diferença para a sua clínica ou atividade profissional.</p>
-      <p class="reassure"><span class="chk"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Uma primeira conversa personalizada, sem compromisso.</p>
+      <h2 class="h2" id="t-final">Vamos descobrir o potencial do seu projeto médico?</h2>
+      <p class="lead">Peça uma análise estratégica para identificar oportunidades de captação, posicionamento e comunicação.</p>
+      <p class="reassure"><span class="chk"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Conversa personalizada e sem compromisso</p>
+      <p class="reassure"><span class="chk"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Avaliação das prioridades do seu projeto</p>
+      <p class="reassure"><span class="chk"><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg></span>Contacto de uma equipa especializada em marketing</p>
     </div>
     <form class="finalform lead-form" id="form-final" novalidate data-origem="final" aria-labelledby="form-final-title">
       <h3 id="form-final-title">Peça a sua Análise Estratégica</h3>
-      <p class="formsub">Preencha os seus dados e a equipa PowerLogos entrará em contacto consigo para conhecer os seus objetivos.</p>
+      <p class="formsub">Deixe os seus dados para entrarmos em contacto.</p>
       <div class="fields">
         <div class="field"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" required placeholder="O seu nome"><span class="err" aria-live="polite"></span></div>
         <div class="field"><label for="f-email">E-mail</label><input id="f-email" name="email" type="email" inputmode="email" autocomplete="email" required placeholder="nome@clinica.pt"><span class="err" aria-live="polite"></span></div>
@@ -728,8 +747,7 @@ html.js .teamimg.rv{transform:none;transition:opacity 1.2s var(--ease)}
       </div>
       <div class="hp" aria-hidden="true"><label for="f-site">Não preencher</label><input id="f-site" name="website" tabindex="-1" autocomplete="off"></div>
       <button type="submit" class="cta">Pedir Análise Estratégica <svg class="icon" aria-hidden="true"><use href="#i-arrow-ur"/></svg></button>
-      <p class="nocommit">Sem compromisso.</p>
-      <p class="form-legal">Ao enviar o formulário, os seus dados serão utilizados para responder ao pedido de contacto, de acordo com a <a href="https://powerlogos.pt/politica-de-privacidade/" target="_blank" rel="noopener">Política de Privacidade</a> da PowerLogos.</p>
+      <p class="form-legal">Os dados serão usados para responder ao seu pedido. Consulte a <a href="https://powerlogos.pt/politica-de-privacidade/" target="_blank" rel="noopener">Política de Privacidade</a>.</p>
       <p class="pend" style="margin-top:12px"><svg class="icon" aria-hidden="true"><use href="#i-clock-pend"/></svg>Destino do formulário a definir (e-mail, CRM). Nesta pré-visualização nada é enviado.</p>
     </form>
   </div>
@@ -792,7 +810,7 @@ html.js .teamimg.rv{transform:none;transition:opacity 1.2s var(--ease)}
   });
 
   // Reveal no scroll: marca os blocos, escalona irmaos, IO + varredura rAF (scroll rapido nao deixa nada preso)
-  var RV=['.trust-row > *','.trust-text > p','.section .h2','.section .lead','.problems h3','.problem','.problem-close','.service','.services .cta-row','.extras','.video-card','.video-copy > :not(.h2):not(.lead)','.case','.presshead .side','.press h3.sub','.press-card','.press-proof','.press-note','.press .cta-row','.step','.method-close','.teamimg','.team-col > :not(.h2)','.question','.reassure','.finalform'];
+  var RV=['.media li','.trust-row > *','.section .h2','.section .lead','.problems h3','.problem','.problem-close','.service','.services .cta-row','.extras','.video-card','.video-copy > :not(.h2):not(.lead)','.case','.presshead .side','.press h3.sub','.press-card','.press-proof','.press-note','.press .cta-row','.step','.method-close','.teamimg','.team-col > :not(.h2)','.question','.reassure','.finalform'];
   var rvs=[];
   RV.forEach(function(sel){ document.querySelectorAll(sel).forEach(function(el){ if(!el.classList.contains('rv') && !el.closest('.top')){ el.classList.add('rv'); rvs.push(el); } }); });
   rvs.forEach(function(el){
