@@ -30,7 +30,7 @@
       "name": "PowerLogos",
       "url": "https://powerlogos.pt/",
       "email": "geral@powerlogos.pt",
-      "telephone": "+351913161454",
+      "telephone": "+351925635119",
       "founder": {"@type": "Person", "name": "João Duarte Luzia"},
       "address": {"@type": "PostalAddress", "streetAddress": "Espaço Amoreiras, Rua D. João V, n.º 24", "postalCode": "1250-091", "addressLocality": "Lisboa", "addressCountry": "PT"},
       "areaServed": "PT"
@@ -46,17 +46,19 @@
     {
       "@type": "FAQPage",
       "mainEntity": [
-        {"@type": "Question", "name": "Trabalham com médicos em nome individual e com clínicas?", "acceptedAnswer": {"@type": "Answer", "text": "Com ambos. Desenvolvemos estratégias para profissionais que querem reforçar a sua marca pessoal e para clínicas que procuram melhorar a comunicação, o posicionamento e a captação de pacientes."}},
-        {"@type": "Question", "name": "Posso contratar apenas a assessoria de imprensa?", "acceptedAnswer": {"@type": "Answer", "text": "Sim, quando o serviço isolado fizer sentido para os objetivos do projeto. A primeira conversa ajuda-nos a perceber qual o modelo de colaboração mais adequado."}},
-        {"@type": "Question", "name": "Já tenho uma equipa de marketing. Podem colaborar com ela?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Podemos avaliar necessidades complementares, por exemplo campanhas de Google Ads, posicionamento médico ou assessoria de imprensa, sem pressupor a substituição de todos os parceiros atuais."}},
-        {"@type": "Question", "name": "Como avaliam os resultados das campanhas?", "acceptedAnswer": {"@type": "Answer", "text": "Com a sua equipa, avaliamos que anúncios geram pedidos de marcação. Analisamos o que está a funcionar e ajustamos o trabalho. Os resultados variam consoante a especialidade, a localização, o investimento e a capacidade de resposta de cada clínica."}},
-        {"@type": "Question", "name": "Quanto custa trabalhar com a PowerLogos Saúde?", "acceptedAnswer": {"@type": "Answer", "text": "O investimento depende dos objetivos, dos serviços necessários e da dimensão do projeto. Após uma primeira conversa, podemos apresentar uma proposta adequada à sua realidade."}}
+        {"@type": "Question", "name": "Posso contratar apenas a assessoria de imprensa?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. A assessoria de imprensa pode ser contratada de forma independente ou em conjunto com os restantes serviços da PowerLogos Saúde."}},
+        {"@type": "Question", "name": "Já tenho uma equipa de marketing. Podem trabalhar em conjunto?", "acceptedAnswer": {"@type": "Answer", "text": "Sim. Podemos colaborar com a sua equipa em áreas específicas, como publicidade digital, produção de conteúdos ou assessoria de imprensa."}},
+        {"@type": "Question", "name": "Como avaliam os resultados das campanhas?", "acceptedAnswer": {"@type": "Answer", "text": "Acompanhamos indicadores como o investimento, o custo por contacto e os pedidos de marcação. Sempre que possível, analisamos também quantos desses pedidos se traduzem em consultas."}},
+        {"@type": "Question", "name": "É possível garantir uma publicação ou uma entrevista?", "acceptedAnswer": {"@type": "Answer", "text": "A decisão editorial pertence a cada órgão de comunicação social. Identificamos temas relevantes, apresentamos propostas às redações e preparamos cada intervenção."}},
+        {"@type": "Question", "name": "Como é definido o investimento?", "acceptedAnswer": {"@type": "Answer", "text": "O orçamento depende dos serviços contratados e dos objetivos de cada cliente. Apresentamos uma proposta personalizada, com a descrição dos serviços, dos honorários e do investimento em publicidade, quando aplicável."}}
       ]
     }
   ]
 }
 </script>
 <script>document.documentElement.classList.add('js')</script>
+<!-- Google Tag Manager GTM-5HL7PLPG e ponto único do Pixel da Meta: só ligam em powerlogos.pt -->
+<script defer src="assets/js/rastreio.js"></script>
 <style>
 @font-face{font-family:"Lora";src:url("assets/fonts/lora-400.woff2") format("woff2");font-weight:400;font-style:normal;font-display:swap}
 @font-face{font-family:"Lora";src:url("assets/fonts/lora-400-italic.woff2") format("woff2");font-weight:400;font-style:italic;font-display:swap}
@@ -87,15 +89,14 @@ p{text-wrap:pretty}
 a{color:inherit;text-underline-offset:3px}
 :focus-visible{outline:2px solid var(--teal);outline-offset:4px;border-radius:6px}
 .dark :focus-visible{outline-color:var(--mint)}
-.wrap{width:min(1256px,100% - 2*var(--pad));margin-inline:auto}
+.wrap{width:min(1140px,100% - 2*var(--pad));margin-inline:auto}
 .icon{width:24px;height:24px;stroke:currentColor;fill:none;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round;flex-shrink:0}
 .h2{font-size:clamp(33px,3.48vw,50px);line-height:1.12}
 .cream{background:var(--cream)}
 .dark{color:#fff}
 .dark .h2{color:#fff}
 
-.eyebrow{display:flex;align-items:center;gap:15px;font-size:15px;line-height:1.35;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--teal)}
-.eyebrow::before{content:"";flex:none;width:33px;height:2px;background:var(--gold)}
+.eyebrow{font-size:15px;line-height:1.35;font-weight:700;letter-spacing:.13em;text-transform:uppercase;color:var(--teal)}
 .dark .eyebrow{color:var(--gold-light)}
 
 /* Botões */
@@ -130,7 +131,6 @@ a{color:inherit;text-underline-offset:3px}
 .hero h1{margin-top:15px;font-size:min(72px,5vw);line-height:1.056;color:#fff;letter-spacing:-.0375em}
 .hero .desc{margin-top:24px;max-width:31.4em;color:var(--on-navy);line-height:1.575;letter-spacing:-.006em}
 .hero .btn{margin-top:29px}
-.note{margin-top:14px;font-size:17px;color:var(--on-navy)}
 .hero-photo{position:absolute;inset:0 0 0 auto;width:max(700px,54.6vw)}
 .hero-photo img{width:100%;height:100%;object-fit:cover;object-position:100% 30%;-webkit-mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 14%,#000 36%);mask-image:linear-gradient(90deg,transparent 0,rgba(0,0,0,.35) 14%,#000 36%)}
 
@@ -141,10 +141,12 @@ a{color:inherit;text-underline-offset:3px}
 .partner:last-child{gap:28px}
 .partner:last-child img{height:38px}
 .media{padding:37px 0 39px}
-.media-title{display:flex;align-items:center;justify-content:center;gap:88px;font-family:var(--sans);font-size:20px;line-height:1.3;font-weight:600;letter-spacing:-.022em;text-align:center}
-.media-title::before,.media-title::after{content:"";flex:none;width:105px;height:2px;background:var(--gold)}
-.logos{--s:.66;display:grid;grid-template-columns:repeat(8,auto);justify-content:space-between;align-items:center;justify-items:center;gap:26px 12px;margin-top:26px}
-.logos img{width:calc(var(--w)*var(--s)*1px)}
+.media-title{font-family:var(--sans);font-size:20px;line-height:1.3;font-weight:600;letter-spacing:-.022em;text-align:center}
+/* 17 logótipos: 9 + 8 no computador, 5 + 4 + 4 + 4 no telemóvel. --u = largura disponível / unidades da linha mais larga */
+.media{container-type:inline-size}
+.logos{--u:calc(100cqw/1716);display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:26px calc(var(--u)*54);margin-top:26px}
+.logos li{flex:none}
+.logos img{width:calc(var(--w)*var(--u))}
 
 /* ===== TESTEMUNHO ===== */
 .testimonial .wrap{display:grid;grid-template-columns:393px minmax(0,1fr);gap:56px;align-items:center;padding:34px 0 36px 21px}
@@ -194,17 +196,16 @@ a{color:inherit;text-underline-offset:3px}
 .press .h2{margin-top:22px;line-height:1.13}
 .press .txt{margin-top:18px;max-width:31em;font-size:19.7px;line-height:1.53;color:var(--on-navy)}
 .press .btn{margin-top:26px}
-.press .fine{margin-top:23px;font-size:15.6px;line-height:1.45;color:var(--on-navy)}
 
 /* ===== QUEM SOMOS ===== */
-.about .wrap{display:grid;grid-template-columns:219px minmax(0,1fr) minmax(0,470px);gap:0 50px;align-items:start;padding:64px 0 60px}
+.about .wrap{display:grid;grid-template-columns:219px minmax(0,1fr) minmax(0,411px);gap:0 40px;align-items:start;padding:64px 0 60px}
 .about .photo{width:100%;aspect-ratio:219/275;object-fit:cover;border-radius:20px}
 .bio{padding-top:16px}
 .bio .h2{margin-top:19px;font-size:clamp(33px,3.26vw,47px)}
 .bio .role{margin-top:9px;font-size:20.2px;font-weight:600;color:var(--teal)}
 .bio .role + p{margin-top:22px;max-width:25.5em}
 .about p:not(.eyebrow):not(.role){font-size:19px;line-height:1.53;color:var(--muted)}
-.team{position:relative;padding:18px 0 26px 48px;margin-top:8px}
+.team{position:relative;padding:18px 0 26px 40px;margin-top:8px}
 .team::before{content:"";position:absolute;left:0;top:0;bottom:0;width:1px;background:var(--gold)}
 .team h3{font-size:32.5px;line-height:1.2}
 .team p{margin-top:21px}
@@ -224,14 +225,14 @@ a{color:inherit;text-underline-offset:3px}
 
 /* ===== FORMULÁRIO ===== */
 .final{background:linear-gradient(105deg,var(--navy) 0,#113649 45%,var(--petrol) 100%)}
-.final .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,660px);gap:22px;align-items:start;padding:50px 0 48px}
+.final .grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,610px);gap:40px;align-items:start;padding:50px 0 48px}
 .final .copy{padding-top:11px}
-.final .h2{margin-top:22px;font-size:clamp(38px,3.78vw,54.4px);line-height:1.11}
+.final .h2{margin-top:22px;font-size:clamp(38px,3.4vw,49px);line-height:1.11}
 .final .copy > p:not(.eyebrow){margin-top:11px;font-size:18.5px;line-height:1.52;color:var(--on-navy)}
 .checks{display:grid;gap:10px;margin-top:44px;font-size:18.7px;line-height:1.45}
 .checks li{display:flex;align-items:flex-start;gap:14px}
 .checks .icon{width:18px;height:18px;margin-top:4px;color:var(--gold-light);stroke-width:3.2}
-.form{background:#fff;color:var(--ink);border:1px solid var(--gold);border-radius:22px;padding:34px 36px 25px 35px}
+.form{background:#fff;color:var(--ink);border:1px solid var(--gold);border-radius:22px;padding:34px 30px 25px}
 .fields{display:grid;grid-template-columns:1fr 1fr;gap:18px 20px}
 .field label{display:block;margin-bottom:6px;font-size:16px;line-height:1.35;font-weight:600;letter-spacing:-.018em}
 .field input{width:100%;min-height:50px;padding:10px 14px;border:1px solid #C6D0D2;border-radius:9px;background:#fff;color:var(--ink);font:400 17px/1.3 var(--sans);caret-color:var(--teal);transition:border-color .2s ease,box-shadow .2s ease}
@@ -257,15 +258,9 @@ a{color:inherit;text-underline-offset:3px}
 
 .sticky{display:none}
 
-/* Filetes dourados sempre visíveis; o do topo desenha-se ao abrir */
-.hero .eyebrow::before{transform-origin:left;animation:traco 1.1s var(--ease) both}
-@keyframes traco{from{transform:scaleX(0)}}
-
 /* ===== Larguras intermédias ===== */
 @media (max-width:1240px){
   .links{gap:clamp(16px,2vw,26px)}.pill{margin-left:4px}
-  .media-title{gap:32px}
-  .logos{--s:.54}
   .testimonial .wrap{padding-left:0;gap:44px}
   .goals ul{gap:32px 40px}
   .about .wrap{grid-template-columns:200px minmax(0,1fr) minmax(0,.9fr);gap:0 36px}
@@ -295,7 +290,7 @@ a{color:inherit;text-underline-offset:3px}
   .hero .btn{margin-top:24px}
   .hero-photo{position:relative;inset:auto;width:100%;margin-top:8px}
   .hero-photo img{aspect-ratio:780/600;object-position:50% 50%;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 26%);mask-image:linear-gradient(180deg,transparent 0,#000 26%)}
-  .logos{--s:.62;grid-template-columns:repeat(4,auto);gap:26px 10px}
+  .logos{--u:calc(min(100cqw,580px)/796);max-width:580px;margin-inline:auto;gap:26px calc(var(--u)*32)}
   .testimonial .wrap,.press .wrap,.final .grid{grid-template-columns:minmax(0,1fr);gap:32px}
   .testimonial .wrap{padding:44px 0 48px}
   .frame{max-width:460px;width:100%}
@@ -313,20 +308,15 @@ a{color:inherit;text-underline-offset:3px}
 }
 @media (max-width:640px){
   .dk{display:none}
-  .eyebrow{font-size:12.5px;gap:11px;letter-spacing:.075em}
-  .eyebrow::before{width:24px}
+  .eyebrow{font-size:12.5px;letter-spacing:.075em}
   .btn{width:100%;min-height:60px;padding-inline:16px;font-size:16.2px;letter-spacing:-.018em;gap:9px}
   .btn .icon{width:18px;height:18px}
-  .note{text-align:center;font-size:16px}
   .partners{gap:10px;padding:18px 0}
   .partner,.partner:last-child{flex:1;width:auto;min-width:0;min-height:64px;gap:8px;padding:8px 6px;justify-content:center;border-radius:13px;font-size:clamp(13px,4.1vw,20px)}
   .partner img{height:26px}.partner:last-child img{height:21px}
   .media{padding:30px 0 34px}
-  .media-title{gap:14px;font-size:17.5px}
-  .media-title::before,.media-title::after{width:auto;flex:1 0 20px}
-  .media-title span{max-width:15.5em}
-  .logos{--s:calc((100vw - 2*var(--pad) - 24px)/765px);gap:24px 8px}
-  .logos img{width:calc((100vw - 2*var(--pad) - 24px)*var(--w)/765)}
+  .media-title{font-size:17.5px}
+  .logos{row-gap:24px}
   .quote{margin-top:16px}
   .who-role{font-size:17px}
   .goals li{gap:16px;font-size:18px}
@@ -335,7 +325,7 @@ a{color:inherit;text-underline-offset:3px}
   .about .photo{width:min(230px,66vw)}
   .bio{padding-top:28px}
   .about p:not(.eyebrow):not(.role),.press .txt,.final .copy > p:not(.eyebrow),.checks{font-size:18px}
-  .faq-head{gap:20px}
+  .faq-head::after{display:none}
   .faq summary{font-size:18.5px;padding-block:15px}
   .faq details p{font-size:17px;padding-right:12px}
   .form{padding:26px 20px 24px}
@@ -354,6 +344,9 @@ a{color:inherit;text-underline-offset:3px}
 </style>
 </head>
 <body>
+<!-- SITE FINAL: descomentar a linha seguinte (GTM sem JavaScript). Desligado na pré-visualização.
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5HL7PLPG" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+-->
 <svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
   <symbol id="i-ur" viewBox="0 0 24 24"><path d="M5 19 19 5M7.5 5H19v11.5"/></symbol>
   <symbol id="i-r" viewBox="0 0 24 24"><path d="M3 12h18M14 5l7 7-7 7"/></symbol>
@@ -384,9 +377,8 @@ a{color:inherit;text-underline-offset:3px}
     <div class="wrap">
       <p class="eyebrow">Marketing para médicos e clínicas</p>
       <h1>Mais pacientes.<br><em>Mais autoridade.</em><br>Mais visibilidade.</h1>
-      <p class="desc">Ajudamos médicos e clínicas a receber mais pedidos de marcação e a dar a conhecer a sua especialidade através de publicidade, marca pessoal e assessoria de imprensa.</p>
+      <p class="desc">Ajudamos médicos e clínicas a atrair novos pacientes e a reforçar a sua reputação através de publicidade digital, marca pessoal e assessoria de imprensa.</p>
       <a class="btn mint" href="#contacto" data-cta="hero">Pedir análise estratégica <svg class="icon" aria-hidden="true"><use href="#i-ur"/></svg></a>
-      <p class="note">Uma primeira conversa sem compromisso.</p>
     </div>
     <picture class="hero-photo">
       <source media="(max-width:900px)" type="image/avif" srcset="assets/img/v3/hero-medico-m-780.avif 780w, assets/img/v3/hero-medico-m-1170.avif 1170w" sizes="100vw" width="780" height="600">
@@ -405,8 +397,8 @@ a{color:inherit;text-underline-offset:3px}
       <div class="partner"><img src="assets/img/v3/mark-meta.webp" width="120" height="80" alt="">Meta Partner</div>
     </div>
     <div class="media">
-      <h2 class="media-title"><span>Meios de comunicação onde os nossos clientes marcaram presença</span></h2>
-      <!-- Ficheiros e ordem enviados pelo cliente a 22/12/2026 -->
+      <h2 class="media-title"><span>Os nossos clientes na comunicação social</span></h2>
+      <!-- Ficheiros e ordem enviados pelo cliente a 22/12/2026; Observador a 29/12/2026 -->
       <ul class="logos">
         <li><img style="--w:167" src="assets/img/v3/imprensa-rtp.webp" width="227" height="68" alt="RTP"></li>
         <li><img style="--w:127" src="assets/img/v3/imprensa-sic.webp" width="173" height="70" alt="SIC"></li>
@@ -414,6 +406,7 @@ a{color:inherit;text-underline-offset:3px}
         <li><img style="--w:111" src="assets/img/v3/imprensa-cnn-portugal.webp" width="151" height="108" alt="CNN Portugal"></li>
         <li><img style="--w:81" src="assets/img/v3/imprensa-publico.webp" width="110" height="116" alt="Público"></li>
         <li><img style="--w:196" src="assets/img/v3/imprensa-expresso.webp" width="267" height="54" alt="Expresso"></li>
+        <li><img style="--w:196" src="assets/img/v3/imprensa-observador.webp" width="267" height="34" alt="Observador"></li>
         <li><img style="--w:111" src="assets/img/v3/imprensa-visao.webp" width="151" height="108" alt="Visão"></li>
         <li><img style="--w:190" src="assets/img/v3/imprensa-visao-saude.webp" width="258" height="113" alt="Visão Saúde"></li>
         <li><img style="--w:91" src="assets/img/v3/imprensa-jornal-de-noticias.webp" width="124" height="102" alt="Jornal de Notícias"></li>
@@ -469,9 +462,9 @@ a{color:inherit;text-underline-offset:3px}
     <p class="eyebrow">Soluções PowerLogos Saúde</p>
     <h2 class="h2" id="t-solucoes">Uma estratégia à medida da sua prática</h2>
     <div class="cards">
-      <article class="card"><img src="assets/img/v3/servico-captacao-800.webp" srcset="assets/img/v3/servico-captacao-800.webp 800w, assets/img/v3/servico-captacao-1200.webp 1200w, assets/img/v3/servico-captacao-1600.webp 1600w" sizes="(max-width:900px) min(560px, 87vw), (max-width:1240px) 28vw, 401px" width="1600" height="628" alt="Computador portátil com um gráfico de barras a subir, numa secretária de madeira com caderno e estetoscópio" loading="lazy" decoding="async"><span class="num">01</span><h3>Captação de pacientes</h3><p>Criamos campanhas no Google e na Meta. Com a sua equipa, avaliamos que anúncios geram pedidos de marcação.</p></article>
-      <article class="card"><img src="assets/img/v3/servico-marca-800.webp" srcset="assets/img/v3/servico-marca-800.webp 800w, assets/img/v3/servico-marca-1200.webp 1200w, assets/img/v3/servico-marca-1600.webp 1600w" sizes="(max-width:900px) min(560px, 87vw), (max-width:1240px) 28vw, 401px" width="1600" height="628" alt="Médica de bata branca a ser filmada no consultório, com a imagem visível no ecrã da câmara" loading="lazy" decoding="async"><span class="num">02</span><h3>Marca pessoal médica</h3><p>Planeamos e produzimos fotografias, vídeos e conteúdos que explicam a sua especialidade na sua própria voz.</p></article>
-      <article class="card"><img src="assets/img/v3/servico-imprensa-800.webp" srcset="assets/img/v3/servico-imprensa-800.webp 800w, assets/img/v3/servico-imprensa-1200.webp 1200w, assets/img/v3/servico-imprensa-1600.webp 1600w" sizes="(max-width:900px) min(560px, 87vw), (max-width:1240px) 28vw, 401px" width="1600" height="628" alt="Microfone de reportagem numa redação, com vista sobre Lisboa ao entardecer" loading="lazy" decoding="async"><span class="num">03</span><h3>Assessoria de imprensa</h3><p>Identificamos temas de interesse público, apresentamos propostas a jornalistas e preparamos consigo as entrevistas.</p></article>
+      <article class="card"><img src="assets/img/v3/servico-captacao-relatorios-800.webp" srcset="assets/img/v3/servico-captacao-relatorios-800.webp 800w, assets/img/v3/servico-captacao-relatorios-1200.webp 1200w, assets/img/v3/servico-captacao-relatorios-1334.webp 1334w" sizes="(max-width:900px) min(560px, 87vw), (max-width:1240px) 28vw, 362px" width="1334" height="524" alt="Relatórios com gráficos de resultados e uma caneta dourada sobre uma secretária de madeira" loading="lazy" decoding="async"><span class="num">01</span><h3>Captação de pacientes</h3><p>Criamos campanhas no Google e na Meta. Com a sua equipa, avaliamos que anúncios geram pedidos de marcação.</p></article>
+      <article class="card"><img src="assets/img/v3/servico-marca-800.webp" srcset="assets/img/v3/servico-marca-800.webp 800w, assets/img/v3/servico-marca-1200.webp 1200w, assets/img/v3/servico-marca-1600.webp 1600w" sizes="(max-width:900px) min(560px, 87vw), (max-width:1240px) 28vw, 362px" width="1600" height="628" alt="Médica de bata branca a ser filmada no consultório, com a imagem visível no ecrã da câmara" loading="lazy" decoding="async"><span class="num">02</span><h3>Marca pessoal médica</h3><p>Desenvolvemos a sua presença digital através de fotografia profissional, vídeo e conteúdos que dão a conhecer a sua experiência e reforçam a sua reputação.</p></article>
+      <article class="card"><img src="assets/img/v3/servico-imprensa-800.webp" srcset="assets/img/v3/servico-imprensa-800.webp 800w, assets/img/v3/servico-imprensa-1200.webp 1200w, assets/img/v3/servico-imprensa-1600.webp 1600w" sizes="(max-width:900px) min(560px, 87vw), (max-width:1240px) 28vw, 362px" width="1600" height="628" alt="Microfone de reportagem numa redação, com vista sobre Lisboa ao entardecer" loading="lazy" decoding="async"><span class="num">03</span><h3>Assessoria de imprensa</h3><p>Identificamos temas de interesse público relacionados com a sua especialidade e apresentamos propostas de artigos e entrevistas às redações.</p></article>
     </div>
   </div>
 </section>
@@ -482,9 +475,8 @@ a{color:inherit;text-underline-offset:3px}
     <div>
       <p class="eyebrow">Assessoria de imprensa médica</p>
       <h2 class="h2" id="t-imprensa">O seu conhecimento pode <br class="dk"><em>chegar mais longe.</em></h2>
-      <p class="txt">Preparamos consigo artigos e entrevistas para televisão, rádio, imprensa escrita e meios digitais.</p>
+      <p class="txt">As perguntas que ouve todos os dias no consultório podem dar origem a uma entrevista, a uma reportagem ou a um artigo de opinião. Ajudamo-lo a transformar a sua experiência clínica em informação útil para o público.</p>
       <a class="btn mint" href="#contacto" data-cta="imprensa">Quero reforçar a minha notoriedade <svg class="icon" aria-hidden="true"><use href="#i-ur"/></svg></a>
-      <p class="fine">A decisão de publicar ou entrevistar cabe a cada órgão de comunicação social.</p>
     </div>
   </div>
 </section>
@@ -496,11 +488,11 @@ a{color:inherit;text-underline-offset:3px}
       <p class="eyebrow">Quem somos</p>
       <h2 class="h2" id="t-quem">João Duarte Luzia</h2>
       <p class="role">Fundador da PowerLogos</p>
-      <p>O João conduz a primeira reunião. Vai ouvir os seus objetivos e identificar consigo as prioridades de comunicação.</p>
+      <p>Na PowerLogos, começamos por conhecer a sua atividade, perceber que serviços pretende desenvolver e identificar as oportunidades de crescimento da sua clínica.</p>
     </div>
     <div class="team">
       <h3>Uma equipa próxima</h3>
-      <p>A partir de Lisboa, trabalhamos com médicos e clínicas de todo o país. Reunimos especialistas em publicidade, produção audiovisual e assessoria de imprensa de acordo com os objetivos de cada projeto.</p>
+      <p>A partir de Lisboa, trabalhamos com médicos e clínicas de todo o país. A nossa equipa reúne profissionais de estratégia, publicidade digital, produção audiovisual e assessoria de imprensa.</p>
     </div>
   </div>
 </section>
@@ -509,11 +501,11 @@ a{color:inherit;text-underline-offset:3px}
   <div class="wrap">
     <div class="faq-head"><h2 class="h2" id="t-faq">Perguntas frequentes</h2></div>
     <div class="faq-list">
-      <details><summary>Trabalham com médicos em nome individual e com clínicas? <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Com ambos. Desenvolvemos estratégias para profissionais que querem reforçar a sua marca pessoal e para clínicas que procuram melhorar a comunicação, o posicionamento e a captação de pacientes.</p></details>
-      <details><summary>Posso contratar apenas a assessoria de imprensa? <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Sim, quando o serviço isolado fizer sentido para os objetivos do projeto. A primeira conversa ajuda-nos a perceber qual o modelo de colaboração mais adequado.</p></details>
-      <details><summary>Já tenho uma equipa de marketing. Podem colaborar com ela? <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Sim. Podemos avaliar necessidades complementares, por exemplo campanhas de Google Ads, posicionamento médico ou assessoria de imprensa, sem pressupor a substituição de todos os parceiros atuais.</p></details>
-      <details><summary>Como avaliam os resultados das campanhas? <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Com a sua equipa, avaliamos que anúncios geram pedidos de marcação. Analisamos o que está a funcionar e ajustamos o trabalho. Os resultados variam consoante a especialidade, a localização, o investimento e a capacidade de resposta de cada clínica.</p></details>
-      <details><summary>Quanto custa trabalhar com a PowerLogos Saúde? <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>O investimento depende dos objetivos, dos serviços necessários e da dimensão do projeto. Após uma primeira conversa, podemos apresentar uma proposta adequada à sua realidade.</p></details>
+      <details><summary>Posso contratar apenas a assessoria de imprensa? <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Sim. A assessoria de imprensa pode ser contratada de forma independente ou em conjunto com os restantes serviços da PowerLogos Saúde.</p></details>
+      <details><summary>Já tenho uma equipa de marketing. Podem trabalhar em conjunto? <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Sim. Podemos colaborar com a sua equipa em áreas específicas, como publicidade digital, produção de conteúdos ou assessoria de imprensa.</p></details>
+      <details><summary>Como avaliam os resultados das campanhas? <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>Acompanhamos indicadores como o investimento, o custo por contacto e os pedidos de marcação. Sempre que possível, analisamos também quantos desses pedidos se traduzem em consultas.</p></details>
+      <details><summary>É possível garantir uma publicação ou uma entrevista? <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>A decisão editorial pertence a cada órgão de comunicação social. Identificamos temas relevantes, apresentamos propostas às redações e preparamos cada intervenção.</p></details>
+      <details><summary>Como é definido o investimento? <svg class="icon" aria-hidden="true"><use href="#i-plus"/></svg></summary><p>O orçamento depende dos serviços contratados e dos objetivos de cada cliente. Apresentamos uma proposta personalizada, com a descrição dos serviços, dos honorários e do investimento em publicidade, quando aplicável.</p></details>
     </div>
   </div>
 </section>
@@ -522,15 +514,16 @@ a{color:inherit;text-underline-offset:3px}
   <div class="wrap grid">
     <div class="copy">
       <p class="eyebrow">Análise estratégica</p>
-      <h2 class="h2" id="t-final">Vamos falar sobre <br><em>o seu projeto?</em></h2>
-      <p>Na primeira conversa, vamos identificar as prioridades para fazer crescer a sua atividade privada.</p>
+      <h2 class="h2" id="t-final">Onde pode crescer <br><em>a sua atividade clínica?</em></h2>
+      <p>Deixe-nos o seu contacto. Vamos conhecer a sua atividade e identificar consigo as áreas em que faz sentido investir.</p>
       <ul class="checks">
-        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Como atrair mais pedidos de marcação</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Como dar a conhecer a sua especialidade</li>
-        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Que temas podem interessar à imprensa</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Aumentar os pedidos de marcação</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Reforçar a sua reputação profissional</li>
+        <li><svg class="icon" aria-hidden="true"><use href="#i-check"/></svg>Identificar oportunidades na comunicação social</li>
       </ul>
     </div>
-    <form class="form" id="form-final" novalidate data-origem="final" aria-labelledby="t-final">
+    <!-- data-envio: endereço que recebe o pedido e o encaminha para saude@powerlogos.pt; responde {"ok":true}. Vazio = pré-visualização, nada é enviado. -->
+    <form class="form" id="form-final" novalidate data-origem="final" data-envio="" aria-labelledby="t-final">
       <div class="fields">
         <div class="field"><label for="f-nome">Nome</label><input id="f-nome" name="nome" autocomplete="name" maxlength="120" required placeholder="O seu nome" aria-describedby="e-nome"><span class="err" id="e-nome" aria-live="polite"></span></div>
         <div class="field"><label for="f-tel">Telemóvel</label><input id="f-tel" name="telefone" type="tel" inputmode="tel" autocomplete="tel" maxlength="24" required placeholder="+351" aria-describedby="e-tel"><span class="err" id="e-tel" aria-live="polite"></span></div>
@@ -539,7 +532,8 @@ a{color:inherit;text-underline-offset:3px}
       </div>
       <div class="hp" aria-hidden="true"><label for="f-site">Não preencher</label><input id="f-site" name="website" tabindex="-1" autocomplete="off"></div>
       <button type="submit" class="btn"><span>Pedir análise estratégica</span> <svg class="icon" aria-hidden="true"><use href="#i-ur"/></svg></button>
-      <p class="legal">Sem compromisso. Utilizamos os seus dados para responder ao seu pedido, de acordo com a nossa <a href="https://powerlogos.pt/politica-de-privacidade/" target="_blank" rel="noopener">Política de Privacidade</a>.</p>
+      <span class="err" id="e-envio" role="alert"></span>
+      <p class="legal">Utilizamos os seus dados para responder ao seu pedido, de acordo com a nossa <a href="https://powerlogos.pt/politica-de-privacidade/" target="_blank" rel="noopener">Política de Privacidade</a>.</p>
     </form>
   </div>
 </section>
@@ -548,7 +542,7 @@ a{color:inherit;text-underline-offset:3px}
 <footer class="foot dark">
   <div class="wrap">
     <a class="brand" href="#inicio" aria-label="PowerLogos Saúde, voltar ao início"><img src="assets/img/v3/logo-powerlogos-branco.webp" width="342" height="156" alt="PowerLogos" loading="lazy"><span>SAÚDE</span></a>
-    <div><a href="mailto:geral@powerlogos.pt">geral@powerlogos.pt</a><span><a href="tel:+351913161454">+351 913 161 454</a><small>(chamada para a rede móvel nacional)</small></span></div>
+    <div><a href="mailto:geral@powerlogos.pt">geral@powerlogos.pt</a><span><a href="tel:+351925635119">+351 925 635 119</a><small>(chamada para a rede móvel nacional)</small></span></div>
     <div><a href="https://powerlogos.pt/politica-de-privacidade/" target="_blank" rel="noopener">Política de Privacidade</a><a href="https://powerlogos.pt/termos-e-condicoes/" target="_blank" rel="noopener">Termos e Condições</a></div>
   </div>
 </footer>
@@ -602,10 +596,21 @@ a{color:inherit;text-underline-offset:3px}
     if(form.elements.website.value) return;
     var first=null; req.forEach(function(i){ if(!check(i) && !first) first=i; });
     if(first){ first.focus(); return; }
-    var b=form.querySelector('.btn'); b.disabled=true; b.firstElementChild.textContent='A enviar…';
-    // Pré-visualização: nenhum dado sai do navegador. Na versão final, enviar para o destino e só redirecionar após sucesso.
-    try{ sessionStorage.setItem('pl_lead_pending',String(Date.now())); }catch(_){}
-    setTimeout(function(){ location.href='obrigado.html?origem='+encodeURIComponent(form.dataset.origem); },500);
+    var b=form.querySelector('.btn'), aviso=$('#e-envio'), destino=form.dataset.envio;
+    aviso.textContent=''; b.disabled=true; b.firstElementChild.textContent='A enviar…';
+    // O evento lead dispara na página de obrigado e só existe se o envio tiver sido confirmado aqui.
+    function sucesso(){
+      try{ sessionStorage.setItem('pl_lead_pending',String(Date.now())); }catch(_){}
+      location.href='obrigado.html?origem='+encodeURIComponent(form.dataset.origem);
+    }
+    if(!destino){ setTimeout(sucesso,500); return; } // pré-visualização: nenhum dado sai do navegador
+    fetch(destino,{method:'POST',body:new FormData(form),headers:{Accept:'application/json'}})
+      .then(function(r){ if(!r.ok) throw new Error(r.status); return r.json(); })
+      .then(function(j){ if(!j || j.ok!==true) throw new Error('recusado'); sucesso(); })
+      .catch(function(){
+        b.disabled=false; b.firstElementChild.textContent='Pedir análise estratégica';
+        aviso.textContent='Não foi possível enviar o pedido. Tente novamente ou ligue para +351 925 635 119.';
+      });
   });
   addEventListener('pageshow',function(){ var b=form.querySelector('.btn'); b.disabled=false; b.firstElementChild.textContent='Pedir análise estratégica'; });
 

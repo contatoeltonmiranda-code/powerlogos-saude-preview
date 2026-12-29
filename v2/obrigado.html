@@ -14,7 +14,7 @@
 *{box-sizing:border-box}
 body{margin:0;min-height:100vh;display:flex;flex-direction:column;font-family:"Inter",Arial,sans-serif;color:#fff;background:linear-gradient(105deg,#0E2439 0,#113649 45%,#145163 100%);-webkit-font-smoothing:antialiased;overflow-x:clip}
 ::selection{background:#97E3D6;color:#0E2439}
-.wrap{width:min(1256px,100% - 2*clamp(20px,6.42vw,92px));margin-inline:auto}
+.wrap{width:min(1140px,100% - 2*clamp(20px,6.42vw,92px));margin-inline:auto}
 header .wrap{height:104px;display:flex;align-items:center;border-bottom:1px solid rgba(211,226,234,.24)}
 header img{width:114px;height:auto;display:block}
 main{flex:1;display:flex;align-items:center;padding:64px 0}
@@ -30,8 +30,12 @@ a:focus-visible{outline:2px solid #97E3D6;outline-offset:4px;border-radius:6px}
 footer .wrap{padding:24px 0;font-size:15px;line-height:2;color:#D3E2EA;border-top:2px solid #C2A26D}
 footer a{color:inherit}
 </style>
+<script defer src="assets/js/rastreio.js"></script>
 </head>
 <body>
+<!-- SITE FINAL: descomentar a linha seguinte (GTM sem JavaScript). Desligado na pré-visualização.
+<noscript><iframe src="https://www.googletagmanager.com/ns.html?id=GTM-5HL7PLPG" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+-->
 <header><div class="wrap"><a href="index.html"><img src="assets/img/v3/logo-powerlogos-branco.webp" width="342" height="156" alt="PowerLogos"></a></div></header>
 <main>
   <div class="wrap">
@@ -50,10 +54,8 @@ footer a{color:inherit}
   // Conversão só após envio bem-sucedido; sessionStorage evita contagem dupla ao atualizar a página.
   var origem=(new URLSearchParams(location.search)).get('origem')||'';
   var pend=null; try{ pend=sessionStorage.getItem('pl_lead_pending'); sessionStorage.removeItem('pl_lead_pending'); }catch(_){}
-  if(pend){
-    window.dataLayer=window.dataLayer||[];
-    window.dataLayer.push({event:'generate_lead',form_location:origem});
-  }
+  // rastreio.js é "defer": já correu quando chega o DOMContentLoaded.
+  if(pend) document.addEventListener('DOMContentLoaded',function(){ if(window.plLead) window.plLead(origem); });
 })();
 </script>
 </body>
